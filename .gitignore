@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# Virtual env
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Env & secrets
+.env
+.env.local
+
+# akochan 本地 Boost 與編譯產物
+external/akochan/.deps/
+external/akochan/obj/
+external/akochan/ai_src/obj/
+external/akochan/system.exe
+external/akochan/libai.so
+
+# Data (大文件不進 git)
+data/models/*
+data/human_logs/*
+data/questions/*
+data/user_profiles/*
+data/learning.sqlite3*
+!data/**/.gitkeep
+
+# OS
+.DS_Store
+Thumbs.db
