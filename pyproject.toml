@@ -5,7 +5,7 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "riichi-tutor"
 version = "0.1.0"
-description = "Adaptive riichi mahjong tutoring agent via cognitive diagnosis from Mortal RL policy"
+description = "Adaptive riichi mahjong tutoring system with Q-value based diagnosis"
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.0",
@@ -15,24 +15,14 @@ dependencies = [
     "fastapi>=0.143",
     "uvicorn>=0.54",
     "google-genai>=2.31",
-    "pyyaml>=6.0",
     "pydantic>=2.0",
-    "openai>=1.0",
-    "tqdm>=4.65",
-    "pandas>=2.0",
 ]
 
 [project.optional-dependencies]
 dev = [
     "pytest>=7.0",
     "httpx>=0.27",        # starlette TestClient
-    "ipython",
-    "jupyter",
-    "matplotlib",
 ]
-
-[project.scripts]
-riichi-tutor = "riichi_tutor.cli:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]

@@ -31,13 +31,8 @@ external/akochan/ai_src/obj/
 external/akochan/system.exe
 external/akochan/libai.so
 
-# Data (大文件不進 git)
-data/models/*
-data/human_logs/*
-data/questions/*
-data/user_profiles/*
-data/learning.sqlite3*
-!data/**/.gitkeep
+# 模型權重與學習資料庫（執行時自動建立）
+data/
 
 # OS
 .DS_Store
