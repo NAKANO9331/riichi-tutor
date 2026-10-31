@@ -15,6 +15,7 @@ import pymahjong
 import uvicorn
 from fastapi import FastAPI
 from fastapi.responses import JSONResponse, Response
+from fastapi.staticfiles import StaticFiles
 from google import genai
 from google.genai import types
 
@@ -1517,7 +1518,8 @@ def next_turn(state):
     return state_updates(new_state)
 
 
-FRONTEND_PATH = Path(__file__).resolve().parent / "static" / "riichi-tutor.html"
+STATIC_DIR = Path(__file__).resolve().parent / "static"   # 前端：index.html、style.css、app.js
+FRONTEND_PATH = STATIC_DIR / "index.html"
 GAME_SESSIONS = {}
 AUTH_FAILURES = {}
 def riichi_discards(state):
@@ -2529,6 +2531,7 @@ with gr.Blocks(title="riichi-tutor") as demo:
 
 server = FastAPI(title="riichi-tutor")
 server.add_route("/", serve_frontend, methods=["GET"])
+server.mount("/static", StaticFiles(directory=STATIC_DIR), name="static")
 server.add_route("/favicon.ico", serve_favicon, methods=["GET"])
 server.add_route("/api/health", api_health, methods=["GET"])
 server.add_route("/api/auth/me", api_auth_me, methods=["GET"])
