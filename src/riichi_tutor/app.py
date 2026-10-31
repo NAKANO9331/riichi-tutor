@@ -1517,7 +1517,7 @@ def next_turn(state):
     return state_updates(new_state)
 
 
-FRONTEND_PATH = Path(__file__).resolve().parents[2] / "riichi-tutor.html"
+FRONTEND_PATH = Path(__file__).resolve().parent / "static" / "riichi-tutor.html"
 GAME_SESSIONS = {}
 AUTH_FAILURES = {}
 def riichi_discards(state):
