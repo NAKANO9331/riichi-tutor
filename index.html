@@ -581,6 +581,12 @@ body.idle #ctr,body.idle #help{opacity:0}
 #borrow .rev .ok::after{content:"✓";position:absolute;left:50%;top:-30px;transform:translateX(-50%) scale(0);width:24px;height:24px;border-radius:50%;background:var(--ver);color:#fff;font:900 14px/24px var(--sans);text-align:center;transition:transform .4s cubic-bezier(.3,1.6,.5,1)}
 #borrow .bc.on .rev .ok::after{transform:translateX(-50%) scale(1)}
 #borrow .bc.on .rev .ok:nth-child(2)::after{transition-delay:.25s}#borrow .bc.on .rev .ok:nth-child(4)::after{transition-delay:.5s}
+#borrow .thx{position:absolute;left:0;right:0;top:930px;display:flex;align-items:center;justify-content:center;gap:34px;font-family:var(--serif);font-size:64px;font-weight:900;letter-spacing:.24em;color:var(--jade);opacity:0;transform:translateY(30px);transition:opacity .6s ease,transform .8s var(--out)}
+#borrow .thx.on{opacity:1;transform:none}
+#borrow .thx span{padding-left:.24em}
+#borrow .thx .stk{display:block;width:180px;height:12px;border-radius:6px;background:linear-gradient(180deg,#fff,#ece6da);box-shadow:0 3px 8px rgba(40,28,10,.2),0 0 0 1px rgba(0,0,0,.06);position:relative;transform:scaleX(0);transition:transform .7s var(--spring) .35s}
+#borrow .thx .stk::after{content:"";position:absolute;left:50%;top:50%;width:9px;height:9px;margin:-4.5px;border-radius:50%;background:var(--ver)}
+#borrow .thx.on .stk{transform:none}
 #cover{transition:background .9s ease}
 body.armed #cover{background:#fff}
 
@@ -1325,25 +1331,6 @@ body.armed #hud,body.armed #help,body.armed #ctr{opacity:0!important}
     <div class="sec q f" data-at="5"><span class="badge" style="background:rgba(255,255,255,.12);color:#ffcf7a"><svg class="ic"><use href="#i-help"/></svg></span><h4>反思題</h4><div class="k">誰最接近聽牌？</div></div>
   </div>
 </section>
-<!-- 實驗分析 -->
-<!-- 6 Q1 結果與限制 -->
-<section class="slide q1" id="res1" data-steps="3">
-  <div class="kick">先導實驗　n = 7</div>
-  <div class="h">實驗分析</div>
-  <div class="legend" style="left:120px;top:236px"><span><i style="background:var(--A)"></i>答案組</span><span><i style="background:var(--E)"></i>解釋組</span></div>
-  <div class="dsg"><span><b style="color:var(--A)">答案組 3 人</b>推薦＋Q 排序</span><span><b style="color:var(--E)">解釋組 4 人</b>再加牌效・攻守・下一巡</span><span>雀魂段位配對 → 隨機分組</span></div>
-  <svg class="chart" id="r1" width="1160" height="540" viewBox="0 0 1160 540" style="left:100px;top:300px;overflow:visible"></svg>
-  <div class="msg card f" data-at="0" style="top:300px"><div class="hh">H1</div><div class="t">訓練末</div><div class="v"><span>70.8%</span><span>67.5%</span></div></div>
-  <div class="msg card f" data-at="1" style="top:475px"><div class="hh">H2</div><div class="t">延遲測驗</div><div class="v"><span>54.4%</span><span>68.3%</span></div></div>
-  <div class="gs card f" data-at="2"><div class="g">0.66<small> g</small></div><div class="lb">延遲增益的效果量 Hedges g</div><div class="ns"><svg class="ic"><use href="#i-alert"/></svg>單尾 p = .23，未達顯著</div></div>
-  <div class="src"><svg class="ic"><use href="#i-alert"/></svg>可接受率；遷移題為新題型（虛線），不宜直接比較</div>
-  <div class="lims f" data-at="2"><h3>研究限制</h3>
-    <div><svg class="ic"><use href="#i-users"/></svg>樣本僅 7 人，只看方向</div>
-    <div><svg class="ic"><use href="#i-tag"/></svg>尚無專家標註金標</div>
-    <div><svg class="ic"><use href="#i-gauge"/></svg>單次測驗誤差 ±9</div>
-    <div><svg class="ic"><use href="#i-cpu"/></svg>使用預訓練權重</div></div>
-  <div class="tip" id="tip1"></div>
-</section>
 <!-- 8 Q2 訓練成績會騙人 -->
 <section class="slide q2" id="q2c" data-steps="3" data-trans="shutter">
   <div class="kick">Q2　有了 AI，我真的更能自主了嗎？</div><div class="qtag"><span><b>Q1</b>研究歷程</span><span><b>Q2</b>AI 與自主</span><span><b>Q3</b>回顧</span></div>
@@ -1400,10 +1387,11 @@ body.armed #hud,body.armed #help,body.armed #ctr{opacity:0!important}
   </div>
 </section>
 <!-- Q3 一頁 -->
-<section class="slide q3" id="borrow" data-steps="9" data-trans="shutter">
+<section class="slide q3" id="borrow" data-steps="10" data-trans="shutter">
   <div class="kick">Q3　回顧這門課：收穫、反思與建議</div><div class="qtag"><span><b>Q1</b>研究歷程</span><span><b>Q2</b>AI 與自主</span><span><b>Q3</b>回顧</span></div>
   <div class="h">連結老師案例</div>
   <div id="bwrap"></div>
+  <div class="thx" data-at="9"><i class="stk"></i><span>謝謝聆聽</span><i class="stk"></i></div>
 </section>
 
 <div id="shut"></div>
@@ -1659,7 +1647,7 @@ H.borrow={
   $("#bwrap").innerHTML=h;
   /* 依量到的組別高度擺放卡片與箭頭 */
   this.G.forEach((g,gi)=>{const q=$("#qg"+gi),t=this.off(q).y,hh=q.offsetHeight;const c=$("#bc"+gi);c.style.top=t+"px";c.style.height=hh+"px";$("#ba"+gi).style.top=(t+hh/2-22)+"px"});
-  this.apply(last?8:0,false)},
+  this.apply(last?9:0,false)},
  off(el){let x=0,y=0;while(el&&el.id!=="borrow"){x+=el.offsetLeft;y+=el.offsetTop;el=el.offsetParent}return {x,y}},
  place(i,re){const c=this.CR[i],el=$("#cp"+i),m=this.IM[c[0]];let x,y,sc;
   if(re){const gi=c[5],j=this.Q[gi].findIndex(q=>q[2].includes(i)),chip=$(`#qt${gi}_${j}`),o=this.off(chip);sc=Math.min(chip.offsetHeight/c[4],chip.offsetWidth/c[3]);x=o.x;y=o.y}
