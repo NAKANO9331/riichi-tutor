@@ -1,11 +1,10 @@
 # riichi-tutor
 
-立直麻將教學 agent：引擎算出每張牌的評分，語言模型負責解說，**每一句可檢查的說法都先經程式驗證，錯的改掉才給學習者看**。
+立直麻將教學 agent：引擎算出每張牌的評分，語言模型負責解說。
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-VLOG--CQL-EE4C2C?logo=pytorch&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-API-4285F4?logo=googlegemini&logoColor=white)
 ![MCP](https://img.shields.io/badge/MCP-server-444)
 ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white)
 
@@ -34,7 +33,7 @@ flowchart LR
   Verify -- 錯誤紀錄 --> Evals[回歸集與自動評測]
 ```
 
-## 技術棧
+## 相關技術
 
 | 層 | 技術 |
 |---|---|
@@ -82,7 +81,7 @@ python3 -m riichi_tutor.agent.evals --quick --check docs/evals/agent_eval_quick.
 
 ## 評測
 
-| 項目 | 開驗證 | 關驗證 |
+| 評測項 | 開驗證 | 關驗證 |
 |---|---:|---:|
 | 解說持續出錯時，學習者看到錯誤解說 | **0%** | 95.5% |
 
