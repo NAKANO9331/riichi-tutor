@@ -5,17 +5,15 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "riichi-tutor"
 version = "0.1.0"
-description = "Adaptive riichi mahjong tutoring system with Q-value based diagnosis"
+description = "Riichi mahjong tutoring agent: every explanation is verified against engine evidence before it reaches the learner"
 requires-python = ">=3.10"
 dependencies = [
     "torch>=2.0",
     "pymahjong==1.1.2",   # mjai_log.py 針對此版本的 reset(seed=) 問題補了相容層
     "numpy>=1.24",
-    "gradio>=6.0",
     "fastapi>=0.143",
     "uvicorn>=0.54",
     "google-genai>=2.31",
-    "pydantic>=2.0",
 ]
 
 [project.optional-dependencies]
@@ -24,10 +22,16 @@ dev = [
     "httpx>=0.27",        # starlette TestClient
 ]
 
+[project.scripts]
+riichi-tutor = "riichi_tutor.app:main"
+
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+"riichi_tutor.web" = ["static/*"]
+"riichi_tutor.agent" = ["bank/*.json", "skills/*.md"]
+
 [tool.pytest.ini_options]
-# 測試以 src.riichi_tutor 匯入，需從專案根目錄解析
-pythonpath = ["."]
+pythonpath = ["src"]
 testpaths = ["tests"]

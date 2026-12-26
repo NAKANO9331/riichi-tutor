@@ -29,10 +29,13 @@ def action_name(action_idx: int) -> str:
     return f"未知[{action_idx}]"
 
 
+MODEL_PATH = Path(__file__).resolve().parents[3] / "data" / "models" / "mahjong_VLOG_CQL.pth"
+
+
 class MahjongModel:
     """封裝 VLOG CQL 模型，提供 Q 值查詢。"""
 
-    def __init__(self, model_path: str | Path = "data/models/mahjong_VLOG_CQL.pth"):
+    def __init__(self, model_path: str | Path = MODEL_PATH):
         model_path = Path(model_path)
         sd = torch.load(model_path, map_location="cpu", weights_only=False)
         self.model = VLOGMahjong(algorithm="ddqn")

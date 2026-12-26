@@ -1,0 +1,146 @@
+[
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "東",
+  "reason": "東家立直，東是現物；打東後仍然 1 向聽，進張也沒有少",
+  "label": 2
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "東",
+  "reason": "東家立直了，打現物東比較安全",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "東",
+  "reason": "跟打東家的牌",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "東",
+  "reason": "感覺東沒用",
+  "label": 0
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "東",
+  "reason": "字牌先打",
+  "label": 0
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "5s",
+  "reason": "5s 是現物所以安全，而且保留了兩面搭子",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "5s",
+  "reason": "留下 2s3s 的兩面搭子，進張比較多",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "5s",
+  "reason": "想要進攻",
+  "label": 0
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "5s",
+  "reason": "東家立直，但打 5s 後還是 1 向聽，我選擇推進手牌，冒一點放銃風險",
+  "label": 2
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "7p",
+  "reason": "7p 是孤張",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "7p",
+  "reason": "7p 是筋，比較安全，打了也不影響向聽",
+  "label": 1
+ },
+ {
+  "position_id": "deck-east-riichi",
+  "chosen": "2s",
+  "reason": "不知道",
+  "label": 0
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "6p",
+  "reason": "南家立直，6p 是現物；6p 有對子，拆一張還是保留搭子",
+  "label": 2
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "9s",
+  "reason": "9s 是南家的現物，安全",
+  "label": 1
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "9s",
+  "reason": "南家立直，打 9s 是現物，而且 9s 是孤張不影響牌效",
+  "label": 2
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "西",
+  "reason": "西是孤張字牌",
+  "label": 1
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "西",
+  "reason": "西家的風，沒用",
+  "label": 0
+ },
+ {
+  "position_id": "gen-002",
+  "chosen": "東",
+  "reason": "東 不是現物，但留著沒用",
+  "label": 1
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "北",
+  "reason": "序盤先處理孤張北，保留萬子與筒子的搭子",
+  "label": 2
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "北",
+  "reason": "北是孤張",
+  "label": 1
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "北",
+  "reason": "習慣先打字牌",
+  "label": 0
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "6m",
+  "reason": "6m 孤張，打了後向聽不變",
+  "label": 1
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "1m",
+  "reason": "1m 有三張，拆掉比較好",
+  "label": 0
+ },
+ {
+  "position_id": "gen-003",
+  "chosen": "1m",
+  "reason": "打 1m 後 2 向聽，序盤寶牌還沒出現，先拆刻子保留打點不划算",
+  "label": 2
+ }
+]

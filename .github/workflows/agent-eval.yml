@@ -1,0 +1,30 @@
+# 每次 push／PR：跑 agent 單元測試，再跑快速評測並和基準線比較；任何不變量不成立或指標退步就失敗。
+name: agent-eval
+on:
+  push:
+    paths: ["src/riichi_tutor/agent/**", "tests/agent/**", "docs/evals/agent_eval_quick.json"]
+  pull_request:
+    paths: ["src/riichi_tutor/agent/**", "tests/agent/**", "docs/evals/agent_eval_quick.json"]
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12", "3.13"]     # 與 pyproject 的 requires-python 一致
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install pytest google-genai httpx
+      - name: 單元測試
+        run: python -m pytest tests/agent -q
+      - name: 評測回歸門檻
+        env:
+          PYTHONPATH: src
+        run: python -m riichi_tutor.agent.evals --quick --out agent_eval_ci --check docs/evals/agent_eval_quick.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: agent-eval-report-${{ matrix.python-version }}
+          path: agent_eval_ci.*

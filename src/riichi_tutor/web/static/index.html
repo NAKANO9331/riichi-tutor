@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f5f5f7" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#111215" media="(prefers-color-scheme: dark)">
+  <title>riichi-tutor</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- 字型不阻塞頁面：連不上 Google Fonts 時先用系統字型，載入後再換上 -->
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700&amp;family=Noto+Serif+TC:wght@600;700;900&amp;display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <svg class="icon-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.5 12 3.5l8.5 7"/><path d="M5.5 9v10.5a1 1 0 0 0 1 1H10v-6h4v6h3.5a1 1 0 0 0 1-1V9"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v15a1 1 0 0 0 1 1h15"/><path d="m8 15 3.5-4 3 2.5L20 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M17 7 7 17M7 7l10 10"/></symbol>
+    <symbol id="i-sidebar" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="15" rx="3"/><path d="M9.5 4.5v15"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+    <symbol id="i-skip-back" viewBox="0 0 24 24"><path d="M18 19 9 12l9-7v14Z"/><path d="M6 5v14"/></symbol>
+    <symbol id="i-skip-forward" viewBox="0 0 24 24"><path d="m6 5 9 7-9 7V5Z"/><path d="M18 5v14"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3.5 8.5 4.5-8.5 4.5L3.5 8 12 3.5Z"/><path d="m3.5 12.5 8.5 4.5 8.5-4.5"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5a7.5 7.5 0 0 1 15 0"/></symbol>
+    <symbol id="i-logout" viewBox="0 0 24 24"><path d="M9 20.5H6a2 2 0 0 1-2-2v-13a2 2 0 0 1 2-2h3"/><path d="m15.5 16.5 4.5-4.5-4.5-4.5"/><path d="M20 12H9"/></symbol>
+    <symbol id="i-bot" viewBox="0 0 24 24"><rect x="4" y="8" width="16" height="12" rx="3"/><path d="M12 8V5"/><circle cx="12" cy="4" r="1"/><path d="M9 13.5v1.5M15 13.5v1.5M2 13v3M22 13v3"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12.5 4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5"/><path d="m6 11 6-6 6 6"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m18 13-6 6-6-6"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 7.5V20"/><path d="M3 5.5a1 1 0 0 1 1-1h5a3 3 0 0 1 3 3 3 3 0 0 1 3-3h5a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1h-6a2 2 0 0 0-2 2 2 2 0 0 0-2-2H4a1 1 0 0 1-1-1Z"/></symbol>
+  </svg>
+
+  <main id="game-stage" aria-label="立直麻將牌桌">
+    <!-- 一張真的有厚度的牌桌：桌面是 3D 平面，牌、牌山、中央機台都是立在上面的立體方塊。
+         四家的東西放在各自的 .side 裡，用同一套座標（+x 是該家右手邊、+y 朝向該家），再整組轉到各方位 -->
+    <div class="room">
+      <section class="table-view">
+        <div class="table-camera">
+          <div id="wall" class="table-plane" role="group" aria-label="牌山">
+            <div class="table-body" aria-hidden="true"><i class="table-edge"></i><i class="table-rim"></i><i class="table-felt"></i></div>
+            <section class="center-panel" aria-label="局況與四家點數">
+              <i class="center-side" aria-hidden="true"></i>
+              <div class="center-top">
+                <div id="center-round" class="center-round">東 1 局</div>
+                <div class="dice-dome" aria-hidden="true"><span class="die" id="die-a"></span><span class="die" id="die-b"></span></div>
+                <div id="center-counter" class="center-counter">本場 0 · 供託 0</div>
+                <div class="center-scores">
+                  <div id="center-score-north" class="center-score north"><span>北</span><strong>25,000</strong></div>
+                  <div id="center-score-east" class="center-score east"><span>東</span><strong>25,000</strong></div>
+                  <div id="center-score-west" class="center-score west"><span>西</span><strong>25,000</strong></div>
+                  <div id="center-score-south" class="center-score south"><span>南</span><strong>25,000</strong></div>
+                </div>
+              </div>
+            </section>
+            <div class="side north">
+              <div id="north-wall" class="wall-row" aria-hidden="true"></div>
+              <section class="river-zone north-river" aria-label="北家牌河">
+                <div class="river-label">北家牌河</div>
+                <div id="north-river" class="river-grid"></div>
+              </section>
+              <div id="north-riichi" class="hidden"><span class="riichi-stick" title="立直"></span></div>
+              <div class="hand-line north">
+                <div id="north-hand" class="opponent-hand north" aria-label="北家手牌背面"></div>
+                <div id="north-fuuro" class="fuuro-note" aria-label="副露"></div>
+              </div>
+            </div>
+            <div class="side west">
+              <div id="west-wall" class="wall-row" aria-hidden="true"></div>
+              <section class="river-zone west-river" aria-label="西家牌河">
+                <div class="river-label">西家牌河</div>
+                <div id="west-river" class="river-grid"></div>
+              </section>
+              <div id="west-riichi" class="hidden"><span class="riichi-stick" title="立直"></span></div>
+              <div class="hand-line west">
+                <div id="west-hand" class="opponent-hand west" aria-label="西家手牌背面"></div>
+                <div id="west-fuuro" class="fuuro-note" aria-label="副露"></div>
+              </div>
+            </div>
+            <div class="side east">
+              <div id="east-wall" class="wall-row" aria-hidden="true"></div>
+              <section class="river-zone east-river" aria-label="東家牌河">
+                <div class="river-label">東家牌河</div>
+                <div id="east-river" class="river-grid"></div>
+              </section>
+              <div id="east-riichi" class="hidden"><span class="riichi-stick" title="立直"></span></div>
+              <div class="hand-line east">
+                <div id="east-hand" class="opponent-hand east" aria-label="東家手牌背面"></div>
+                <div id="east-fuuro" class="fuuro-note" aria-label="副露"></div>
+              </div>
+            </div>
+            <div class="side south">
+              <div id="south-wall" class="wall-row" aria-hidden="true"></div>
+              <section class="river-zone south-river" aria-label="你的牌河">
+                <div class="river-label">南家牌河</div>
+                <div id="south-river" class="river-grid"></div>
+              </section>
+              <div id="south-riichi" class="hidden"><span class="riichi-stick" title="立直"></span></div>
+            </div>
+          </div>
+          <div class="table-plane seat-plane">
+            <section class="seat north" aria-label="北家資訊">
+              <span class="seat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
+              <div class="seat-badge">
+                <div class="seat-name">北家</div>
+                <div id="north-score" class="seat-score">25,000 點</div>
+              </div>
+            </section>
+            <section class="seat west" aria-label="西家資訊">
+              <span class="seat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
+              <div class="seat-badge">
+                <div class="seat-name">西家</div>
+                <div id="west-score" class="seat-score">25,000 點</div>
+              </div>
+            </section>
+            <section class="seat east" aria-label="東家資訊">
+              <span class="seat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
+              <div class="seat-badge">
+                <div class="seat-name">東家</div>
+                <div id="east-score" class="seat-score">25,000 點</div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <div id="wall-details" class="wall-details" hidden>牌山：剩餘 69 張 · 寶牌指示牌 1萬</div>
+        <div class="round-hud" aria-label="本局資訊">
+          <span class="dora-chip">寶牌指示牌 <span id="dora-slot" class="dora-indicators"><span class="dora-tile">1萬</span></span></span>
+          <span class="hud-divider"></span>
+          <span class="dora-chip">剩餘牌 <strong id="remaining-tiles" class="hud-value">69</strong></span>
+        </div>
+        <section class="seat south active" aria-label="南家資訊，目前由你決策">
+          <span class="seat-avatar" aria-hidden="true"><svg class="icon"><use href="#i-user"/></svg></span>
+          <div class="seat-badge">
+            <div class="seat-name">南家 · 你</div>
+            <div id="south-score" class="seat-score">25,000 點</div>
+          </div>
+        </section>
+        <div class="hand-line south">
+          <div id="player-hand" class="player-rack" aria-label="你的手牌"></div>
+          <div id="south-fuuro" class="fuuro-note" aria-label="你的副露"></div>
+        </div>
+        <button id="home-return" class="home-button home-return" type="button"><svg class="icon" aria-hidden="true"><use href="#i-home"/></svg>主頁</button>
+        <button id="analysis-open-button" class="home-button analysis-open-button" type="button"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg>學習記錄</button>
+        <div id="action-bar" class="action-bar" aria-label="鳴牌與立直操作"></div>
+        <nav class="replay-controls" aria-label="復盤導覽">
+          <button id="wall-toggle" type="button" aria-pressed="false"><svg class="icon" aria-hidden="true"><use href="#i-layers"/></svg>牌山</button>
+          <button id="round-prev" type="button" aria-label="上一局"><svg class="icon" aria-hidden="true"><use href="#i-skip-back"/></svg></button>
+          <span id="replay-round" class="replay-label">東 1 局</span>
+          <button id="round-next" type="button" aria-label="下一局"><svg class="icon" aria-hidden="true"><use href="#i-skip-forward"/></svg></button>
+          <button id="turn-prev" type="button" aria-label="上一巡"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg></button>
+          <span id="replay-turn" class="replay-label turn-label">1 巡</span>
+          <button id="turn-next" type="button" aria-label="下一巡"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"/></svg></button>
+          <button id="replay-return" class="live-return" type="button">示例復盤</button>
+        </nav>
+        <div class="hint-switches" aria-label="教學開關">
+          <div id="difference-note" class="difference-note" hidden></div>
+          <button id="prayer-toggle" class="hint-toggle on" type="button" aria-pressed="true">ON 祈禱提示</button>
+          <button id="difference-toggle" class="hint-toggle on" type="button" aria-pressed="true">ON 差異</button>
+          <button id="next-difference" class="hint-toggle on" type="button">ON 下一個差異</button>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <aside id="classroom" class="classroom-drawer" aria-label="模式選單" aria-hidden="true">
+    <button id="drawer-handle" class="drawer-handle" type="button" aria-label="開啟模式選單" aria-expanded="false">
+      <svg class="icon" aria-hidden="true"><use href="#i-sidebar"/></svg>
+      <span>模式</span>
+    </button>
+
+    <div class="drawer-body">
+    <header class="drawer-header">
+      <div>
+        <div class="drawer-eyebrow">riichi-tutor</div>
+        <h1 class="drawer-title">選擇模式</h1>
+      </div>
+      <button id="drawer-close" class="icon-button" type="button" aria-label="關閉教室側邊欄"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </header>
+
+    <section class="side-card" aria-labelledby="mode-title">
+      <h2 id="mode-title" class="side-card-title">對局與學習</h2>
+      <button class="mode-option" type="button" data-mode="practice" aria-pressed="false">
+        <span class="radio-dot"></span>
+        <span>
+          <span class="mode-name block">學習模式</span>
+          <span class="mode-detail block">何切題 · 每題 Q 值分析</span>
+        </span>
+      </button>
+      <button class="mode-option selected" type="button" data-mode="battle" aria-pressed="true">
+        <span class="radio-dot"></span>
+        <span>
+          <span class="mode-name block">機器人對戰</span>
+          <span class="mode-detail block">和牌或流局後統一複盤</span>
+        </span>
+      </button>
+    </section>
+    </div>
+  </aside>
+
+  <section id="analysis-panel" class="analysis-panel" aria-label="學習與復盤" aria-live="polite">
+    <button id="analysis-close" class="icon-button analysis-close" type="button" aria-label="收起分析"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+
+    <section id="practice-context" class="mode-context practice-only" aria-label="何切題局況">
+      <h2>何切練習 · <span id="practice-stage">中盤</span><span id="check-pill" class="check-pill" hidden>檢核題</span></h2>
+      <p id="practice-focus">本題焦點：綜合判斷</p>
+      <p id="practice-training-reason">作答後會依你的決策調整後續題目。</p>
+      <p id="practice-situation">正在準備題目</p>
+    </section>
+
+    <section id="battle-summary" class="mode-context battle-only" aria-label="對局複盤摘要" hidden>
+      <h2>整場對局複盤</h2>
+      <p id="battle-outcome">等待終局</p>
+      <p id="battle-score">點數變化：—</p>
+      <p id="battle-operations">操作：—</p>
+      <p id="battle-dora">最終寶牌指示牌：—</p>
+      <p id="battle-standings"></p>
+    </section>
+
+    <section id="think-card" class="side-card think-card practice-only" aria-labelledby="think-title">
+      <h2 id="think-title" class="side-card-title">打出前先想一下</h2>
+      <p id="confidence-label" class="field-label">對這一打有多少把握？</p>
+      <div id="confidence" class="confidence" role="group" aria-labelledby="confidence-label">
+        <button type="button" data-value="1" aria-pressed="false" aria-label="1，沒把握">1</button>
+        <button type="button" data-value="2" aria-pressed="false">2</button>
+        <button type="button" data-value="3" aria-pressed="false">3</button>
+        <button type="button" data-value="4" aria-pressed="false">4</button>
+        <button type="button" data-value="5" aria-pressed="false" aria-label="5，很有把握">5</button>
+      </div>
+      <div class="confidence-ends" aria-hidden="true"><span>沒把握</span><span>很有把握</span></div>
+      <label class="field-label" for="reason">為什麼打這張？<small>可以不填</small></label>
+      <textarea id="reason" rows="2" maxlength="200" placeholder="例如：留兩面搭子，進張比較多"></textarea>
+    </section>
+
+    <section id="step-guide" class="side-card step-guide practice-only" aria-labelledby="step-title">
+      <div class="step-top"><span>單步測試指導</span><span id="step-count">步驟 1 / 5</span></div>
+      <div id="step-progress" class="step-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span></div>
+      <h3 id="step-title">觀察局況</h3>
+      <p id="step-description">先觀察局名、風位與點數。</p>
+      <div class="step-actions">
+        <button id="step-prev" type="button">上一步</button>
+        <button id="step-next" type="button">下一步</button>
+      </div>
+      <button id="step-skip" class="step-skip" type="button">跳過指導直接選牌</button>
+    </section>
+
+    <section id="result-card" class="side-card result-card practice-only" aria-label="Q 值結果" hidden>
+      <h2 class="side-card-title">結果揭露</h2>
+      <div class="result-row chosen">
+        <div class="result-row-head"><span id="chosen-tile-label">你選的牌</span><strong id="chosen-q-label">Q 0.72</strong></div>
+        <div class="result-track"><div id="chosen-q-bar" class="result-fill"></div></div>
+      </div>
+      <div class="result-row best">
+        <div class="result-row-head"><span id="best-tile-label">模型推薦</span><strong id="best-q-label">Q 0.95</strong></div>
+        <div class="result-track"><div id="best-q-bar" class="result-fill"></div></div>
+      </div>
+      <p id="confident-mistake" class="result-note" hidden>你很有把握，但這一打和推薦差得多。這種題最值得回頭看。</p>
+      <div id="reason-grade" class="reason-grade" hidden>
+        <div class="reason-grade-head"><span>你的理由</span><strong id="reason-score"></strong></div>
+        <p id="reason-text"></p>
+        <p id="reason-note"></p>
+      </div>
+    </section>
+
+    <section id="review-card" class="review-card" aria-live="polite">
+      <h2 id="review-title" class="side-card-title">本巡解析</h2>
+      <div id="review-feedback" class="review-feedback"></div>
+      <div id="review-turns" class="review-turns battle-only"></div>
+      <div id="review-waiting" class="review-waiting" hidden>
+        <p>解說正在寫，結果可以先看。</p>
+        <span></span><span></span><span></span>
+      </div>
+      <p id="verify-note" class="verify-note" hidden><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg><span></span></p>
+      <div id="review-content" class="review-content"></div>
+      <div id="dispute" class="dispute" hidden>
+        <button id="dispute-toggle" class="step-skip" type="button" aria-expanded="false" aria-controls="dispute-form">這段解說有錯？</button>
+        <form id="dispute-form" class="dispute-form" hidden>
+          <label for="dispute-text">哪裡不對？寫一句就好，會重新計算後回答你。</label>
+          <textarea id="dispute-text" rows="2" maxlength="200" placeholder="例如：七筒已經打過了，不可能還剩三張"></textarea>
+          <button id="dispute-send" type="submit">重新計算</button>
+        </form>
+        <p id="dispute-reply" class="dispute-reply" role="status" hidden></p>
+      </div>
+      <button id="review-action" class="review-action" type="button">下一題</button>
+      <button id="review-home" class="review-action" type="button" hidden>返回主頁</button>
+    </section>
+
+    <section class="side-card practice-only" aria-labelledby="data-title">
+      <h2 id="data-title" class="side-card-title">學習統計</h2>
+      <div class="data-row"><span>模型命中率</span><span id="accuracy-value" class="data-value">尚未作答</span></div>
+      <div class="data-row"><span>平均 Q 值損失</span><span id="q-gap-value" class="data-value">尚未作答</span></div>
+      <div class="data-row"><span>弱點抽題</span><span id="weakness-value" class="data-value">綜合判斷</span></div>
+      <div class="data-row"><span>本次對局</span><span id="game-status-value" class="data-value">載入中</span></div>
+      <p id="mode-note" class="quiet-note">對戰途中不顯示分析或提示。所有決策會在牌局結束後統一複盤。</p>
+    </section>
+
+    <section class="side-card practice-only" aria-labelledby="learning-title">
+      <h2 id="learning-title" class="side-card-title">學習歷程與牌風</h2>
+      <div class="data-row"><span>牌風推估</span><span id="style-value" class="data-value">資料累積中</span></div>
+      <p id="style-note" class="learning-caption">完成練習後逐步更新。</p>
+      <div class="data-row"><span>優先補強階段</span><span id="stage-weakness-value" class="data-value">觀察中</span></div>
+      <div class="data-row"><span>牌效／防守失誤</span><span id="weakness-count-value" class="data-value">0／0 次</span></div>
+      <div class="data-row"><span>迎立直決策</span><span id="threat-count-value" class="data-value">0 次</span></div>
+      <div class="data-row"><span>鳴牌機會／選擇</span><span id="call-choice-value" class="data-value">0／0 次</span></div>
+      <div class="data-row"><span>鳴牌・槓／立直</span><span id="call-style-value" class="data-value">0／0 次</span></div>
+      <p id="stage-breakdown" class="learning-caption">序盤、中盤、後盤表現將逐步累積。</p>
+      <div id="practice-learning-history" class="learning-history" aria-label="最近學習決策"></div>
+      <button class="step-skip" type="button" data-open-dashboard>查看完整練習統計</button>
+    </section>
+  </section>
+
+  <section id="home-screen" class="home-screen" aria-label="主頁">
+    <div class="account-actions" aria-label="帳號">
+      <span id="account-status"></span>
+      <button id="auth-open" type="button"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>登入／註冊</button>
+      <button id="auth-logout" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>登出</button>
+    </div>
+    <div class="home-inner">
+      <h1>riichi-tutor</h1>
+      <div class="home-options">
+        <button class="home-card" type="button" data-start="battle">
+          <span class="home-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-bot"/></svg></span>
+          <svg class="icon home-card-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          <strong class="home-card-title">機器人對戰</strong>
+        </button>
+        <button class="home-card" type="button" data-start="practice">
+          <span class="home-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-book"/></svg></span>
+          <svg class="icon home-card-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          <strong class="home-card-title">學習模式</strong>
+        </button>
+        <button class="home-card" type="button" data-open-dashboard>
+          <span class="home-card-icon" aria-hidden="true"><svg class="icon"><use href="#i-chart"/></svg></span>
+          <svg class="icon home-card-arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+          <strong class="home-card-title">練習統計</strong>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboard-screen" class="dashboard-screen" aria-label="練習統計" hidden>
+    <div class="dash-inner">
+      <header class="dash-bar">
+        <button id="dashboard-back" class="dash-back" type="button"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"/></svg>返回</button>
+        <h1>練習統計</h1>
+      </header>
+      <div class="dash-filters">
+        <div class="segmented" data-filter="mode" role="group" aria-label="紀錄類型">
+          <button type="button" data-value="practice">練習</button>
+          <button type="button" data-value="battle">對戰</button>
+          <button type="button" data-value="all">全部</button>
+        </div>
+        <div class="segmented" data-filter="days" role="group" aria-label="時間範圍">
+          <button type="button" data-value="7">近 7 天</button>
+          <button type="button" data-value="30">近 30 天</button>
+          <button type="button" data-value="">全部</button>
+        </div>
+      </div>
+      <div id="dash-body" class="dash-body" aria-live="polite"></div>
+    </div>
+  </section>
+  <div id="dash-tooltip" class="dash-tooltip" role="tooltip" hidden></div>
+
+  <div id="auth-modal" class="auth-modal" role="dialog" aria-modal="true" aria-labelledby="auth-title" hidden>
+    <div class="auth-card">
+      <button id="auth-close" class="icon-button auth-close" type="button" aria-label="關閉帳號視窗"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+      <h2 id="auth-title">登入學習帳號</h2>
+      <div class="auth-tabs">
+        <button type="button" data-auth-mode="login" class="active">登入</button>
+        <button type="button" data-auth-mode="register">註冊</button>
+      </div>
+      <form id="auth-form">
+        <label for="auth-username">帳號</label>
+        <input id="auth-username" name="username" autocomplete="username" required minlength="3" maxlength="32" pattern="[A-Za-z0-9_]+" />
+        <label for="auth-password">密碼</label>
+        <input id="auth-password" name="password" type="password" autocomplete="current-password" required maxlength="128" />
+        <label class="claim-label"><input id="auth-claim" type="checkbox" />匯入此瀏覽器原有的匿名學習紀錄</label>
+        <p class="auth-note">帳號資料只存於這台伺服器；密碼不會保存在瀏覽器。新帳號密碼至少 12 字元。</p>
+        <p id="auth-error" class="auth-error" role="alert"></p>
+        <button id="auth-submit" class="auth-submit" type="submit">登入</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite">拖到牌桌即可打出</div>
+  <div id="loading-mask" class="loading-mask" aria-hidden="true">
+    <div id="loading-message" class="loading-mark">牌局準備中</div>
+  </div>
+
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,12338 @@
+[
+ {
+  "id": "deck-east-riichi",
+  "round": "東2局",
+  "stage": "中盤",
+  "turn_number": 9,
+  "tiles_remaining": 41,
+  "dora_indicators": [
+   "8m"
+  ],
+  "hand": [
+   "2m",
+   "3m",
+   "4m",
+   "6m",
+   "7m",
+   "8m",
+   "3p",
+   "4p",
+   "5p",
+   "7p",
+   "2s",
+   "3s",
+   "東",
+   "5s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 24000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 27000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "flagship",
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "東",
+    "q": 0.82
+   },
+   {
+    "tile": "3s",
+    "q": -0.12
+   },
+   {
+    "tile": "2s",
+    "q": -0.544
+   },
+   {
+    "tile": "4p",
+    "q": -0.568
+   },
+   {
+    "tile": "6m",
+    "q": -0.696
+   },
+   {
+    "tile": "7p",
+    "q": -0.952
+   },
+   {
+    "tile": "2m",
+    "q": -0.992
+   },
+   {
+    "tile": "8m",
+    "q": -1.024
+   },
+   {
+    "tile": "5s",
+    "q": -1.168
+   },
+   {
+    "tile": "3p",
+    "q": -1.528
+   },
+   {
+    "tile": "4m",
+    "q": -1.656
+   },
+   {
+    "tile": "7m",
+    "q": -1.72
+   },
+   {
+    "tile": "5p",
+    "q": -1.744
+   },
+   {
+    "tile": "3m",
+    "q": -1.752
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.44,
+    "expected": -2.49
+   },
+   "3m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.64,
+    "expected": -3.44
+   },
+   "4m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.52,
+    "expected": -3.32
+   },
+   "6m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.52,
+    "expected": -2.12
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.6,
+    "expected": -3.4
+   },
+   "8m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.48,
+    "expected": -2.53
+   },
+   "3p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.36,
+    "expected": -3.16
+   },
+   "4p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.36,
+    "expected": -1.96
+   },
+   "5p": {
+    "deal_in_rate": 0.13,
+    "value_after": -1.48,
+    "expected": -3.43
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.64,
+    "expected": -2.44
+   },
+   "2s": {
+    "deal_in_rate": 0.07,
+    "value_after": -0.88,
+    "expected": -1.93
+   },
+   "3s": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.8,
+    "expected": -1.4
+   },
+   "5s": {
+    "deal_in_rate": 0.13,
+    "value_after": -0.76,
+    "expected": -2.71
+   },
+   "東": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.6,
+    "expected": -0.6
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "東"
+   ]
+  }
+ },
+ {
+  "id": "gen-002",
+  "round": "東2局",
+  "stage": "序盤",
+  "turn_number": 6,
+  "tiles_remaining": 46,
+  "dora_indicators": [
+   "8s"
+  ],
+  "hand": [
+   "6m",
+   "7m",
+   "7m",
+   "7m",
+   "2p",
+   "3p",
+   "5s",
+   "6s",
+   "6s",
+   "7s",
+   "7s",
+   "9s",
+   "東",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 30000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "東",
+    "q": 0.212
+   },
+   {
+    "tile": "9s",
+    "q": -0.092
+   },
+   {
+    "tile": "西",
+    "q": -0.54
+   },
+   {
+    "tile": "6s",
+    "q": -0.696
+   },
+   {
+    "tile": "2p",
+    "q": -0.856
+   },
+   {
+    "tile": "3p",
+    "q": -0.92
+   },
+   {
+    "tile": "6m",
+    "q": -1.752
+   },
+   {
+    "tile": "7m",
+    "q": -1.88
+   },
+   {
+    "tile": "7s",
+    "q": -2.008
+   },
+   {
+    "tile": "5s",
+    "q": -2.128
+   }
+  ],
+  "risk_by_tile": {
+   "6m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.64,
+    "expected": -3.44
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.8,
+    "expected": -3.6
+   },
+   "2p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.72,
+    "expected": -2.32
+   },
+   "3p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.8,
+    "expected": -2.4
+   },
+   "5s": {
+    "deal_in_rate": 0.13,
+    "value_after": -1.96,
+    "expected": -3.91
+   },
+   "6s": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.52,
+    "expected": -2.12
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.96,
+    "expected": -3.76
+   },
+   "9s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.74,
+    "expected": -1.74
+   },
+   "東": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.36,
+    "expected": -1.36
+   },
+   "西": {
+    "deal_in_rate": 0.06,
+    "value_after": -1.4,
+    "expected": -2.3
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "9s",
+    "東"
+   ]
+  }
+ },
+ {
+  "id": "gen-003",
+  "round": "東1局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "9m"
+  ],
+  "hand": [
+   "1m",
+   "1m",
+   "1m",
+   "2m",
+   "2m",
+   "6m",
+   "4p",
+   "5p",
+   "6p",
+   "6p",
+   "7p",
+   "8p",
+   "3s",
+   "中"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "中",
+    "q": 1.38
+   },
+   {
+    "tile": "6m",
+    "q": 0.632
+   },
+   {
+    "tile": "3s",
+    "q": 0.6
+   },
+   {
+    "tile": "6p",
+    "q": 0.44
+   },
+   {
+    "tile": "8p",
+    "q": 0.376
+   },
+   {
+    "tile": "1m",
+    "q": 0.372
+   },
+   {
+    "tile": "2m",
+    "q": 0.312
+   },
+   {
+    "tile": "4p",
+    "q": 0.312
+   },
+   {
+    "tile": "5p",
+    "q": 0.28
+   },
+   {
+    "tile": "7p",
+    "q": 0.248
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.1,
+    "expected": -1.16
+   },
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.8,
+    "expected": -0.86
+   },
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.4,
+    "expected": -0.46
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.8,
+    "expected": -0.86
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.64,
+    "expected": -0.7
+   },
+   "7p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.88,
+    "expected": -0.94
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.72,
+    "expected": -0.78
+   },
+   "3s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.44,
+    "expected": -0.5
+   },
+   "中": {
+    "deal_in_rate": 0.004,
+    "value_after": 0.16,
+    "expected": 0.1
+   }
+  }
+ },
+ {
+  "id": "gen-004",
+  "round": "東3局",
+  "stage": "後盤",
+  "turn_number": 15,
+  "tiles_remaining": 10,
+  "dora_indicators": [
+   "8s"
+  ],
+  "hand": [
+   "1m",
+   "5m",
+   "5m",
+   "6m",
+   "7m",
+   "8m",
+   "3p",
+   "5p",
+   "8p",
+   "9p",
+   "8s",
+   "8s",
+   "北",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1m",
+    "q": -0.444
+   },
+   {
+    "tile": "北",
+    "q": -0.444
+   },
+   {
+    "tile": "白",
+    "q": -0.444
+   },
+   {
+    "tile": "9p",
+    "q": -0.796
+   },
+   {
+    "tile": "5m",
+    "q": -1.032
+   },
+   {
+    "tile": "8m",
+    "q": -1.096
+   },
+   {
+    "tile": "8s",
+    "q": -1.096
+   },
+   {
+    "tile": "3p",
+    "q": -1.128
+   },
+   {
+    "tile": "5p",
+    "q": -1.128
+   },
+   {
+    "tile": "8p",
+    "q": -1.16
+   },
+   {
+    "tile": "6m",
+    "q": -1.576
+   },
+   {
+    "tile": "7m",
+    "q": -1.64
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.12,
+    "expected": -2.18
+   },
+   "5m": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.48,
+    "expected": -2.54
+   },
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -3.16,
+    "expected": -3.22
+   },
+   "7m": {
+    "deal_in_rate": 0.004,
+    "value_after": -3.24,
+    "expected": -3.3
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.56,
+    "expected": -2.62
+   },
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.6,
+    "expected": -2.66
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.6,
+    "expected": -2.66
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.64,
+    "expected": -2.7
+   },
+   "9p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.56,
+    "expected": -2.62
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.56,
+    "expected": -2.62
+   },
+   "北": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.12,
+    "expected": -2.18
+   },
+   "白": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.12,
+    "expected": -2.18
+   }
+  }
+ },
+ {
+  "id": "gen-005",
+  "round": "東2局",
+  "stage": "中盤",
+  "turn_number": 10,
+  "tiles_remaining": 30,
+  "dora_indicators": [
+   "南"
+  ],
+  "hand": [
+   "6m",
+   "6m",
+   "7m",
+   "8m",
+   "9m",
+   "7p",
+   "8p",
+   "9p",
+   "4s",
+   "5s",
+   "5s",
+   "7s",
+   "7s",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 22000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 24000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 18000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "白",
+    "q": -0.06
+   },
+   {
+    "tile": "9p",
+    "q": -0.236
+   },
+   {
+    "tile": "9m",
+    "q": -0.324
+   },
+   {
+    "tile": "6m",
+    "q": -0.504
+   },
+   {
+    "tile": "8p",
+    "q": -0.536
+   },
+   {
+    "tile": "8m",
+    "q": -0.984
+   },
+   {
+    "tile": "4s",
+    "q": -1.112
+   },
+   {
+    "tile": "5s",
+    "q": -1.264
+   },
+   {
+    "tile": "7s",
+    "q": -1.272
+   },
+   {
+    "tile": "7m",
+    "q": -1.976
+   },
+   {
+    "tile": "7p",
+    "q": -1.976
+   }
+  ],
+  "risk_by_tile": {
+   "6m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.28,
+    "expected": -1.88
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.92,
+    "expected": -3.72
+   },
+   "8m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.88,
+    "expected": -2.48
+   },
+   "9m": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.28,
+    "expected": -2.03
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.92,
+    "expected": -3.72
+   },
+   "8p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.92,
+    "expected": -1.92
+   },
+   "9p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.92,
+    "expected": -1.92
+   },
+   "4s": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.84,
+    "expected": -2.64
+   },
+   "5s": {
+    "deal_in_rate": 0.13,
+    "value_after": -0.88,
+    "expected": -2.83
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.04,
+    "expected": -2.84
+   },
+   "白": {
+    "deal_in_rate": 0.06,
+    "value_after": -0.8,
+    "expected": -1.7
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "8p",
+    "9p"
+   ]
+  }
+ },
+ {
+  "id": "gen-006",
+  "round": "東1局",
+  "stage": "中盤",
+  "turn_number": 8,
+  "tiles_remaining": 38,
+  "dora_indicators": [
+   "4p"
+  ],
+  "hand": [
+   "3m",
+   "5m",
+   "3p",
+   "3p",
+   "3p",
+   "8p",
+   "8p",
+   "8p",
+   "9p",
+   "8s",
+   "8s",
+   "東",
+   "白",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 20000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 34000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": true
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "9p",
+    "q": 0.596
+   },
+   {
+    "tile": "東",
+    "q": 0.596
+   },
+   {
+    "tile": "3m",
+    "q": -0.76
+   },
+   {
+    "tile": "白",
+    "q": -0.892
+   },
+   {
+    "tile": "3p",
+    "q": -0.92
+   },
+   {
+    "tile": "8s",
+    "q": -1.056
+   },
+   {
+    "tile": "8p",
+    "q": -1.216
+   },
+   {
+    "tile": "5m",
+    "q": -1.68
+   }
+  ],
+  "risk_by_tile": {
+   "3m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.6,
+    "expected": -2.2
+   },
+   "5m": {
+    "deal_in_rate": 0.13,
+    "value_after": -1.4,
+    "expected": -3.35
+   },
+   "3p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.8,
+    "expected": -2.4
+   },
+   "8p": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.72,
+    "expected": -2.77
+   },
+   "9p": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.88,
+    "expected": -0.88
+   },
+   "8s": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.52,
+    "expected": -2.57
+   },
+   "東": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.88,
+    "expected": -0.88
+   },
+   "白": {
+    "deal_in_rate": 0.06,
+    "value_after": -1.84,
+    "expected": -2.74
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "9p",
+    "東"
+   ]
+  }
+ },
+ {
+  "id": "gen-007",
+  "round": "東3局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "4s"
+  ],
+  "hand": [
+   "3m",
+   "9m",
+   "1p",
+   "2p",
+   "2p",
+   "2p",
+   "3p",
+   "5p",
+   "6p",
+   "6p",
+   "7p",
+   "8p",
+   "9p",
+   "6s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 24000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "9m",
+    "q": 0.5
+   },
+   {
+    "tile": "9p",
+    "q": 0.404
+   },
+   {
+    "tile": "1p",
+    "q": 0.372
+   },
+   {
+    "tile": "5p",
+    "q": 0.04
+   },
+   {
+    "tile": "6p",
+    "q": -0.376
+   },
+   {
+    "tile": "2p",
+    "q": -1.08
+   },
+   {
+    "tile": "7p",
+    "q": -1.08
+   },
+   {
+    "tile": "8p",
+    "q": -1.08
+   },
+   {
+    "tile": "3m",
+    "q": -1.432
+   },
+   {
+    "tile": "6s",
+    "q": -1.432
+   },
+   {
+    "tile": "3p",
+    "q": -2.04
+   }
+  ],
+  "risk_by_tile": {
+   "3m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.24,
+    "expected": -3.04
+   },
+   "9m": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.0,
+    "expected": -1.0
+   },
+   "1p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.16,
+    "expected": -1.16
+   },
+   "2p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.0,
+    "expected": -2.6
+   },
+   "3p": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.0,
+    "expected": -3.8
+   },
+   "5p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.2,
+    "expected": -1.2
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.12,
+    "expected": -1.72
+   },
+   "7p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.0,
+    "expected": -2.6
+   },
+   "8p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.0,
+    "expected": -2.6
+   },
+   "9p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.12,
+    "expected": -1.12
+   },
+   "6s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.24,
+    "expected": -3.04
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "9m",
+    "1p",
+    "5p",
+    "9p"
+   ]
+  }
+ },
+ {
+  "id": "gen-008",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "6m"
+  ],
+  "hand": [
+   "8m",
+   "2p",
+   "3p",
+   "4p",
+   "6p",
+   "8p",
+   "8p",
+   "8p",
+   "5s",
+   "5s",
+   "6s",
+   "6s",
+   "北",
+   "發"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 24000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "北",
+    "q": 0.148
+   },
+   {
+    "tile": "發",
+    "q": 0.116
+   },
+   {
+    "tile": "6p",
+    "q": -0.408
+   },
+   {
+    "tile": "8m",
+    "q": -0.76
+   },
+   {
+    "tile": "6s",
+    "q": -0.888
+   },
+   {
+    "tile": "2p",
+    "q": -0.92
+   },
+   {
+    "tile": "5s",
+    "q": -1.368
+   },
+   {
+    "tile": "3p",
+    "q": -1.4
+   },
+   {
+    "tile": "8p",
+    "q": -1.664
+   },
+   {
+    "tile": "4p",
+    "q": -2.36
+   }
+  ],
+  "risk_by_tile": {
+   "8m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.6,
+    "expected": -2.2
+   },
+   "2p": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.4,
+    "expected": -2.4
+   },
+   "3p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.4,
+    "expected": -3.0
+   },
+   "4p": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.4,
+    "expected": -4.2
+   },
+   "6p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.76,
+    "expected": -1.76
+   },
+   "8p": {
+    "deal_in_rate": 0.07,
+    "value_after": -2.28,
+    "expected": -3.33
+   },
+   "5s": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.36,
+    "expected": -2.96
+   },
+   "6s": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.36,
+    "expected": -2.36
+   },
+   "北": {
+    "deal_in_rate": 0.008,
+    "value_after": -1.32,
+    "expected": -1.44
+   },
+   "發": {
+    "deal_in_rate": 0.008,
+    "value_after": -1.36,
+    "expected": -1.48
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "2p",
+    "6p",
+    "6s"
+   ]
+  }
+ },
+ {
+  "id": "gen-009",
+  "round": "東3局",
+  "stage": "序盤",
+  "turn_number": 4,
+  "tiles_remaining": 54,
+  "dora_indicators": [
+   "1s"
+  ],
+  "hand": [
+   "7m",
+   "8m",
+   "8m",
+   "8m",
+   "1p",
+   "1p",
+   "2p",
+   "2p",
+   "6p",
+   "4s",
+   "5s",
+   "5s",
+   "6s",
+   "發"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "發",
+    "q": 0.996
+   },
+   {
+    "tile": "7m",
+    "q": 0.28
+   },
+   {
+    "tile": "6p",
+    "q": 0.28
+   },
+   {
+    "tile": "5s",
+    "q": 0.28
+   },
+   {
+    "tile": "1p",
+    "q": 0.1
+   },
+   {
+    "tile": "2p",
+    "q": -0.2
+   },
+   {
+    "tile": "8m",
+    "q": -0.584
+   },
+   {
+    "tile": "4s",
+    "q": -0.68
+   },
+   {
+    "tile": "6s",
+    "q": -0.68
+   }
+  ],
+  "risk_by_tile": {
+   "7m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.92,
+    "expected": -1.98
+   },
+   "1p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.44,
+    "expected": -1.5
+   },
+   "2p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.44,
+    "expected": -1.5
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.04,
+    "expected": -2.1
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.04,
+    "expected": -2.1
+   },
+   "發": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.32,
+    "expected": -0.38
+   }
+  }
+ },
+ {
+  "id": "gen-010",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "2m"
+  ],
+  "hand": [
+   "1m",
+   "1m",
+   "1m",
+   "1m",
+   "4m",
+   "2p",
+   "2p",
+   "5p",
+   "5p",
+   "5p",
+   "8p",
+   "9s",
+   "9s",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 30000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 20000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "counterexample",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "西",
+    "q": -0.076
+   },
+   {
+    "tile": "1m",
+    "q": -0.548
+   },
+   {
+    "tile": "9s",
+    "q": -1.316
+   },
+   {
+    "tile": "8p",
+    "q": -1.408
+   },
+   {
+    "tile": "2p",
+    "q": -1.792
+   },
+   {
+    "tile": "4m",
+    "q": -1.848
+   },
+   {
+    "tile": "5p",
+    "q": -2.32
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.56,
+    "expected": -2.31
+   },
+   "4m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.76,
+    "expected": -3.56
+   },
+   "2p": {
+    "deal_in_rate": 0.07,
+    "value_after": -2.44,
+    "expected": -3.49
+   },
+   "5p": {
+    "deal_in_rate": 0.13,
+    "value_after": -2.2,
+    "expected": -4.15
+   },
+   "8p": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.96,
+    "expected": -3.01
+   },
+   "9s": {
+    "deal_in_rate": 0.05,
+    "value_after": -2.52,
+    "expected": -3.27
+   },
+   "西": {
+    "deal_in_rate": 0.008,
+    "value_after": -1.6,
+    "expected": -1.72
+   }
+  }
+ },
+ {
+  "id": "gen-011",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "2m"
+  ],
+  "hand": [
+   "3m",
+   "3m",
+   "3m",
+   "3m",
+   "5m",
+   "5m",
+   "5p",
+   "6p",
+   "6p",
+   "7p",
+   "4s",
+   "5s",
+   "6s",
+   "南"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 20000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 36000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": true
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "南",
+    "q": 0.948
+   },
+   {
+    "tile": "6p",
+    "q": -0.184
+   },
+   {
+    "tile": "4s",
+    "q": -0.184
+   },
+   {
+    "tile": "6s",
+    "q": -0.184
+   },
+   {
+    "tile": "3m",
+    "q": -0.2
+   },
+   {
+    "tile": "5p",
+    "q": -0.536
+   },
+   {
+    "tile": "5m",
+    "q": -1.36
+   },
+   {
+    "tile": "7p",
+    "q": -1.528
+   },
+   {
+    "tile": "5s",
+    "q": -1.776
+   }
+  ],
+  "risk_by_tile": {
+   "3m": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.9,
+    "expected": -1.5
+   },
+   "5m": {
+    "deal_in_rate": 0.13,
+    "value_after": -1.0,
+    "expected": -2.95
+   },
+   "5p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.32,
+    "expected": -1.92
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.88,
+    "expected": -1.48
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.36,
+    "expected": -3.16
+   },
+   "4s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.48,
+    "expected": -1.48
+   },
+   "5s": {
+    "deal_in_rate": 0.13,
+    "value_after": -1.52,
+    "expected": -3.47
+   },
+   "6s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.48,
+    "expected": -1.48
+   },
+   "南": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.44,
+    "expected": -0.44
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "4s",
+    "6s",
+    "南"
+   ]
+  }
+ },
+ {
+  "id": "gen-012",
+  "round": "東1局",
+  "stage": "中盤",
+  "turn_number": 10,
+  "tiles_remaining": 30,
+  "dora_indicators": [
+   "7s"
+  ],
+  "hand": [
+   "2m",
+   "3m",
+   "4m",
+   "7m",
+   "3p",
+   "4p",
+   "6p",
+   "6p",
+   "7p",
+   "7p",
+   "8p",
+   "3s",
+   "南",
+   "中"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 22000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 35000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 26000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "counterexample"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "南",
+    "q": -0.172
+   },
+   {
+    "tile": "3s",
+    "q": -0.472
+   },
+   {
+    "tile": "6p",
+    "q": -0.568
+   },
+   {
+    "tile": "3p",
+    "q": -0.888
+   },
+   {
+    "tile": "中",
+    "q": -0.924
+   },
+   {
+    "tile": "4p",
+    "q": -1.016
+   },
+   {
+    "tile": "8p",
+    "q": -1.504
+   },
+   {
+    "tile": "7p",
+    "q": -1.816
+   },
+   {
+    "tile": "7m",
+    "q": -1.88
+   },
+   {
+    "tile": "2m",
+    "q": -2.08
+   },
+   {
+    "tile": "4m",
+    "q": -2.648
+   },
+   {
+    "tile": "3m",
+    "q": -2.744
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.07,
+    "value_after": -2.8,
+    "expected": -3.85
+   },
+   "3m": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.88,
+    "expected": -4.68
+   },
+   "4m": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.76,
+    "expected": -4.56
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.8,
+    "expected": -3.6
+   },
+   "3p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.76,
+    "expected": -2.36
+   },
+   "4p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.92,
+    "expected": -2.52
+   },
+   "6p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.96,
+    "expected": -1.96
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.72,
+    "expected": -3.52
+   },
+   "8p": {
+    "deal_in_rate": 0.07,
+    "value_after": -2.08,
+    "expected": -3.13
+   },
+   "3s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.84,
+    "expected": -1.84
+   },
+   "南": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.84,
+    "expected": -1.84
+   },
+   "中": {
+    "deal_in_rate": 0.06,
+    "value_after": -1.88,
+    "expected": -2.78
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "6p",
+    "3s",
+    "南"
+   ]
+  }
+ },
+ {
+  "id": "gen-014",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 13,
+  "tiles_remaining": 18,
+  "dora_indicators": [
+   "5m"
+  ],
+  "hand": [
+   "1m",
+   "1m",
+   "2m",
+   "2m",
+   "6m",
+   "7m",
+   "8m",
+   "3s",
+   "4s",
+   "7s",
+   "8s",
+   "9s",
+   "北",
+   "北"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 18000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "counterexample",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1m",
+    "q": 0.676
+   },
+   {
+    "tile": "北",
+    "q": 0.644
+   },
+   {
+    "tile": "2m",
+    "q": 0.408
+   },
+   {
+    "tile": "3s",
+    "q": 0.184
+   },
+   {
+    "tile": "4s",
+    "q": 0.184
+   },
+   {
+    "tile": "9s",
+    "q": -0.124
+   },
+   {
+    "tile": "8m",
+    "q": -0.424
+   },
+   {
+    "tile": "8s",
+    "q": -0.456
+   },
+   {
+    "tile": "7m",
+    "q": -0.488
+   },
+   {
+    "tile": "7s",
+    "q": -0.488
+   },
+   {
+    "tile": "6m",
+    "q": -0.632
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.72,
+    "expected": -0.78
+   },
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.68,
+    "expected": -0.74
+   },
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.98,
+    "expected": -2.04
+   },
+   "7m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "3s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "7s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.76,
+    "expected": -1.82
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "北": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.76,
+    "expected": -0.82
+   }
+  }
+ },
+ {
+  "id": "gen-015",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 12,
+  "tiles_remaining": 22,
+  "dora_indicators": [
+   "5m"
+  ],
+  "hand": [
+   "2m",
+   "3m",
+   "2p",
+   "5p",
+   "5p",
+   "5p",
+   "7p",
+   "6s",
+   "7s",
+   "8s",
+   "9s",
+   "9s",
+   "9s",
+   "北"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 31000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "2p",
+    "q": 0.456
+   },
+   {
+    "tile": "6s",
+    "q": -0.024
+   },
+   {
+    "tile": "北",
+    "q": -0.028
+   },
+   {
+    "tile": "9s",
+    "q": -0.116
+   },
+   {
+    "tile": "5p",
+    "q": -0.568
+   },
+   {
+    "tile": "2m",
+    "q": -0.768
+   },
+   {
+    "tile": "8s",
+    "q": -0.792
+   },
+   {
+    "tile": "7p",
+    "q": -1.08
+   },
+   {
+    "tile": "3m",
+    "q": -1.432
+   },
+   {
+    "tile": "7s",
+    "q": -1.848
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.16,
+    "expected": -2.21
+   },
+   "3m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.24,
+    "expected": -3.04
+   },
+   "2p": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.68,
+    "expected": -0.68
+   },
+   "5p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.36,
+    "expected": -1.96
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.8,
+    "expected": -2.6
+   },
+   "6s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.28,
+    "expected": -1.28
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.76,
+    "expected": -3.56
+   },
+   "8s": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.64,
+    "expected": -2.24
+   },
+   "9s": {
+    "deal_in_rate": 0.03,
+    "value_after": -1.32,
+    "expected": -1.77
+   },
+   "北": {
+    "deal_in_rate": 0.06,
+    "value_after": -0.76,
+    "expected": -1.66
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "2p",
+    "6s"
+   ]
+  }
+ },
+ {
+  "id": "gen-016",
+  "round": "東2局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "8m"
+  ],
+  "hand": [
+   "2m",
+   "3m",
+   "4m",
+   "2p",
+   "4p",
+   "9p",
+   "9p",
+   "1s",
+   "8s",
+   "8s",
+   "8s",
+   "白",
+   "白",
+   "發"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1s",
+    "q": 0.548
+   },
+   {
+    "tile": "發",
+    "q": 0.548
+   },
+   {
+    "tile": "9p",
+    "q": 0.196
+   },
+   {
+    "tile": "2p",
+    "q": -0.008
+   },
+   {
+    "tile": "白",
+    "q": -0.06
+   },
+   {
+    "tile": "4p",
+    "q": -0.104
+   },
+   {
+    "tile": "2m",
+    "q": -0.52
+   },
+   {
+    "tile": "4m",
+    "q": -0.52
+   },
+   {
+    "tile": "3m",
+    "q": -0.648
+   },
+   {
+    "tile": "8s",
+    "q": -0.712
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.84,
+    "expected": -1.9
+   },
+   "3m": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.0,
+    "expected": -2.06
+   },
+   "4m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.84,
+    "expected": -1.9
+   },
+   "2p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.2,
+    "expected": -1.26
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.32,
+    "expected": -1.38
+   },
+   "9p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.32,
+    "expected": -1.38
+   },
+   "1s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.88,
+    "expected": -0.94
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.08,
+    "expected": -2.14
+   },
+   "白": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.64,
+    "expected": -1.7
+   },
+   "發": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.88,
+    "expected": -0.94
+   }
+  }
+ },
+ {
+  "id": "gen-018",
+  "round": "東2局",
+  "stage": "後盤",
+  "turn_number": 12,
+  "tiles_remaining": 22,
+  "dora_indicators": [
+   "南"
+  ],
+  "hand": [
+   "4m",
+   "8m",
+   "8m",
+   "8m",
+   "4p",
+   "7p",
+   "8p",
+   "9p",
+   "4s",
+   "8s",
+   "8s",
+   "8s",
+   "中",
+   "中"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 18000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "4s",
+    "q": 0.824
+   },
+   {
+    "tile": "4m",
+    "q": 0.696
+   },
+   {
+    "tile": "4p",
+    "q": 0.664
+   },
+   {
+    "tile": "9p",
+    "q": 0.484
+   },
+   {
+    "tile": "中",
+    "q": 0.42
+   },
+   {
+    "tile": "7p",
+    "q": 0.216
+   },
+   {
+    "tile": "8p",
+    "q": 0.184
+   },
+   {
+    "tile": "8m",
+    "q": 0.152
+   },
+   {
+    "tile": "8s",
+    "q": 0.152
+   }
+  ],
+  "risk_by_tile": {
+   "4m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.32,
+    "expected": -0.38
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.36,
+    "expected": -0.42
+   },
+   "7p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "9p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.16,
+    "expected": -0.22
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "中": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   }
+  }
+ },
+ {
+  "id": "gen-019",
+  "round": "東3局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "1s"
+  ],
+  "hand": [
+   "4p",
+   "4p",
+   "4p",
+   "4p",
+   "5p",
+   "5p",
+   "6p",
+   "1s",
+   "2s",
+   "3s",
+   "5s",
+   "6s",
+   "9s",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 22000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "西",
+    "q": 0.868
+   },
+   {
+    "tile": "9s",
+    "q": 0.804
+   },
+   {
+    "tile": "5p",
+    "q": 0.344
+   },
+   {
+    "tile": "6s",
+    "q": 0.152
+   },
+   {
+    "tile": "5s",
+    "q": 0.056
+   },
+   {
+    "tile": "1s",
+    "q": 0.004
+   },
+   {
+    "tile": "4p",
+    "q": -0.04
+   },
+   {
+    "tile": "6p",
+    "q": -0.104
+   },
+   {
+    "tile": "3s",
+    "q": -0.264
+   },
+   {
+    "tile": "2s",
+    "q": -0.504
+   }
+  ],
+  "risk_by_tile": {
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.24,
+    "expected": -1.3
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.76,
+    "expected": -0.82
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.32,
+    "expected": -1.38
+   },
+   "1s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.56,
+    "expected": -1.62
+   },
+   "2s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.82,
+    "expected": -1.88
+   },
+   "3s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.52,
+    "expected": -1.58
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.12,
+    "expected": -1.18
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.56,
+    "expected": -0.62
+   },
+   "西": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.48,
+    "expected": -0.54
+   }
+  }
+ },
+ {
+  "id": "gen-021",
+  "round": "東3局",
+  "stage": "中盤",
+  "turn_number": 7,
+  "tiles_remaining": 42,
+  "dora_indicators": [
+   "中"
+  ],
+  "hand": [
+   "2m",
+   "2m",
+   "6m",
+   "8m",
+   "4p",
+   "7p",
+   "1s",
+   "1s",
+   "1s",
+   "3s",
+   "4s",
+   "9s",
+   "9s",
+   "北"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 33000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "counterexample"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "8m",
+    "q": -0.088
+   },
+   {
+    "tile": "9s",
+    "q": -0.108
+   },
+   {
+    "tile": "北",
+    "q": -0.956
+   },
+   {
+    "tile": "2m",
+    "q": -1.152
+   },
+   {
+    "tile": "1s",
+    "q": -1.156
+   },
+   {
+    "tile": "3s",
+    "q": -1.56
+   },
+   {
+    "tile": "6m",
+    "q": -1.624
+   },
+   {
+    "tile": "4s",
+    "q": -1.656
+   },
+   {
+    "tile": "4p",
+    "q": -1.976
+   },
+   {
+    "tile": "7p",
+    "q": -1.976
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.64,
+    "expected": -2.69
+   },
+   "6m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.48,
+    "expected": -3.28
+   },
+   "8m": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.36,
+    "expected": -1.36
+   },
+   "4p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.92,
+    "expected": -3.72
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.92,
+    "expected": -3.72
+   },
+   "1s": {
+    "deal_in_rate": 0.05,
+    "value_after": -2.32,
+    "expected": -3.07
+   },
+   "3s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.4,
+    "expected": -3.2
+   },
+   "4s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.52,
+    "expected": -3.32
+   },
+   "9s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.76,
+    "expected": -1.76
+   },
+   "北": {
+    "deal_in_rate": 0.06,
+    "value_after": -1.92,
+    "expected": -2.82
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "8m",
+    "9s"
+   ]
+  }
+ },
+ {
+  "id": "gen-022",
+  "round": "東1局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "7p"
+  ],
+  "hand": [
+   "8m",
+   "4p",
+   "5p",
+   "6p",
+   "9p",
+   "1s",
+   "7s",
+   "7s",
+   "8s",
+   "8s",
+   "8s",
+   "9s",
+   "東",
+   "東"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 26000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": true
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "counterexample",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "9p",
+    "q": 0.148
+   },
+   {
+    "tile": "9s",
+    "q": -0.18
+   },
+   {
+    "tile": "1s",
+    "q": -0.42
+   },
+   {
+    "tile": "東",
+    "q": -0.556
+   },
+   {
+    "tile": "8m",
+    "q": -0.664
+   },
+   {
+    "tile": "8s",
+    "q": -0.832
+   },
+   {
+    "tile": "6p",
+    "q": -1.176
+   },
+   {
+    "tile": "7s",
+    "q": -1.592
+   },
+   {
+    "tile": "4p",
+    "q": -2.168
+   },
+   {
+    "tile": "5p",
+    "q": -2.288
+   }
+  ],
+  "risk_by_tile": {
+   "8m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.48,
+    "expected": -2.08
+   },
+   "4p": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.16,
+    "expected": -3.96
+   },
+   "5p": {
+    "deal_in_rate": 0.13,
+    "value_after": -2.16,
+    "expected": -4.11
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.12,
+    "expected": -2.72
+   },
+   "9p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.44,
+    "expected": -1.44
+   },
+   "1s": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.4,
+    "expected": -2.15
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.44,
+    "expected": -3.24
+   },
+   "8s": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.24,
+    "expected": -2.29
+   },
+   "9s": {
+    "deal_in_rate": 0.03,
+    "value_after": -1.4,
+    "expected": -1.85
+   },
+   "東": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.32,
+    "expected": -2.32
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "9p",
+    "東"
+   ]
+  }
+ },
+ {
+  "id": "gen-024",
+  "round": "東2局",
+  "stage": "後盤",
+  "turn_number": 12,
+  "tiles_remaining": 22,
+  "dora_indicators": [
+   "西"
+  ],
+  "hand": [
+   "4m",
+   "5m",
+   "6m",
+   "6m",
+   "8m",
+   "3s",
+   "3s",
+   "3s",
+   "6s",
+   "6s",
+   "8s",
+   "8s",
+   "9s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 18000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "8m",
+    "q": 0.328
+   },
+   {
+    "tile": "4m",
+    "q": 0.104
+   },
+   {
+    "tile": "9s",
+    "q": 0.028
+   },
+   {
+    "tile": "5m",
+    "q": -0.376
+   },
+   {
+    "tile": "8s",
+    "q": -0.544
+   },
+   {
+    "tile": "6s",
+    "q": -1.144
+   },
+   {
+    "tile": "6m",
+    "q": -1.176
+   },
+   {
+    "tile": "3s",
+    "q": -1.304
+   }
+  ],
+  "risk_by_tile": {
+   "4m": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.12,
+    "expected": -1.12
+   },
+   "5m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.12,
+    "expected": -1.72
+   },
+   "6m": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.92,
+    "expected": -2.72
+   },
+   "8m": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.84,
+    "expected": -0.84
+   },
+   "3s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.08,
+    "expected": -2.88
+   },
+   "6s": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.88,
+    "expected": -2.68
+   },
+   "8s": {
+    "deal_in_rate": 0.07,
+    "value_after": -0.88,
+    "expected": -1.93
+   },
+   "9s": {
+    "deal_in_rate": 0.05,
+    "value_after": -0.84,
+    "expected": -1.59
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "4m",
+    "8m"
+   ]
+  }
+ },
+ {
+  "id": "gen-025",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 13,
+  "tiles_remaining": 18,
+  "dora_indicators": [
+   "3p"
+  ],
+  "hand": [
+   "3m",
+   "4m",
+   "5m",
+   "6m",
+   "2p",
+   "6p",
+   "6p",
+   "6p",
+   "5s",
+   "6s",
+   "7s",
+   "8s",
+   "9s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 27000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": true
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "2p",
+    "q": 1.128
+   },
+   {
+    "tile": "3m",
+    "q": 0.712
+   },
+   {
+    "tile": "5s",
+    "q": 0.488
+   },
+   {
+    "tile": "7s",
+    "q": 0.392
+   },
+   {
+    "tile": "6m",
+    "q": 0.232
+   },
+   {
+    "tile": "8s",
+    "q": 0.128
+   },
+   {
+    "tile": "9s",
+    "q": 0.028
+   },
+   {
+    "tile": "4m",
+    "q": -0.088
+   },
+   {
+    "tile": "5m",
+    "q": -0.088
+   },
+   {
+    "tile": "6p",
+    "q": -1.048
+   },
+   {
+    "tile": "6s",
+    "q": -1.048
+   }
+  ],
+  "risk_by_tile": {
+   "3m": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.36,
+    "expected": -0.36
+   },
+   "4m": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.76,
+    "expected": -1.36
+   },
+   "5m": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.76,
+    "expected": -1.36
+   },
+   "6m": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.36,
+    "expected": -0.96
+   },
+   "2p": {
+    "deal_in_rate": 0.0,
+    "value_after": 0.16,
+    "expected": 0.16
+   },
+   "6p": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.76,
+    "expected": -2.56
+   },
+   "5s": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.04,
+    "expected": -0.64
+   },
+   "6s": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.76,
+    "expected": -2.56
+   },
+   "7s": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.76,
+    "expected": -0.76
+   },
+   "8s": {
+    "deal_in_rate": 0.07,
+    "value_after": -0.04,
+    "expected": -1.09
+   },
+   "9s": {
+    "deal_in_rate": 0.05,
+    "value_after": -0.84,
+    "expected": -1.59
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "3m",
+    "2p",
+    "7s"
+   ]
+  }
+ },
+ {
+  "id": "gen-027",
+  "round": "東3局",
+  "stage": "中盤",
+  "turn_number": 9,
+  "tiles_remaining": 34,
+  "dora_indicators": [
+   "白"
+  ],
+  "hand": [
+   "6m",
+   "8m",
+   "1p",
+   "1p",
+   "1p",
+   "2p",
+   "3p",
+   "6p",
+   "8p",
+   "8p",
+   "2s",
+   "3s",
+   "4s",
+   "南"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "南",
+    "q": 0.644
+   },
+   {
+    "tile": "6p",
+    "q": 0.248
+   },
+   {
+    "tile": "8p",
+    "q": 0.184
+   },
+   {
+    "tile": "1p",
+    "q": 0.132
+   },
+   {
+    "tile": "8m",
+    "q": 0.056
+   },
+   {
+    "tile": "6m",
+    "q": -0.04
+   },
+   {
+    "tile": "2p",
+    "q": -0.168
+   },
+   {
+    "tile": "3p",
+    "q": -0.168
+   },
+   {
+    "tile": "4s",
+    "q": -0.456
+   },
+   {
+    "tile": "2s",
+    "q": -0.488
+   },
+   {
+    "tile": "3s",
+    "q": -0.552
+   }
+  ],
+  "risk_by_tile": {
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.24,
+    "expected": -1.3
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.12,
+    "expected": -1.18
+   },
+   "1p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.4,
+    "expected": -1.46
+   },
+   "2p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.4,
+    "expected": -1.46
+   },
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.4,
+    "expected": -1.46
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.88,
+    "expected": -0.94
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "2s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "3s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.88,
+    "expected": -1.94
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.76,
+    "expected": -1.82
+   },
+   "南": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.76,
+    "expected": -0.82
+   }
+  }
+ },
+ {
+  "id": "gen-028",
+  "round": "東3局",
+  "stage": "中盤",
+  "turn_number": 8,
+  "tiles_remaining": 38,
+  "dora_indicators": [
+   "4p"
+  ],
+  "hand": [
+   "7m",
+   "7m",
+   "8m",
+   "8m",
+   "9m",
+   "9m",
+   "6s",
+   "7s",
+   "8s",
+   "8s",
+   "東",
+   "西",
+   "北",
+   "北"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 26000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "西",
+    "q": 0.868
+   },
+   {
+    "tile": "東",
+    "q": 0.804
+   },
+   {
+    "tile": "6s",
+    "q": 0.184
+   },
+   {
+    "tile": "7s",
+    "q": 0.184
+   },
+   {
+    "tile": "8s",
+    "q": 0.184
+   },
+   {
+    "tile": "9m",
+    "q": 0.068
+   },
+   {
+    "tile": "北",
+    "q": -0.06
+   },
+   {
+    "tile": "7m",
+    "q": -0.296
+   },
+   {
+    "tile": "8m",
+    "q": -0.36
+   }
+  ],
+  "risk_by_tile": {
+   "7m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.56,
+    "expected": -1.62
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.64,
+    "expected": -1.7
+   },
+   "9m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.48,
+    "expected": -1.54
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "7s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "東": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.56,
+    "expected": -0.62
+   },
+   "西": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.48,
+    "expected": -0.54
+   },
+   "北": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.64,
+    "expected": -1.7
+   }
+  }
+ },
+ {
+  "id": "gen-030",
+  "round": "東3局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "中"
+  ],
+  "hand": [
+   "1m",
+   "6m",
+   "6m",
+   "7m",
+   "7m",
+   "8m",
+   "6p",
+   "8p",
+   "8p",
+   "8p",
+   "6s",
+   "6s",
+   "6s",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 19000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 20000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "西",
+    "q": 0.628
+   },
+   {
+    "tile": "1m",
+    "q": 0.028
+   },
+   {
+    "tile": "6p",
+    "q": -0.248
+   },
+   {
+    "tile": "8p",
+    "q": -0.248
+   },
+   {
+    "tile": "6m",
+    "q": -0.6
+   },
+   {
+    "tile": "6s",
+    "q": -0.728
+   },
+   {
+    "tile": "8m",
+    "q": -0.992
+   },
+   {
+    "tile": "7m",
+    "q": -1.528
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.05,
+    "value_after": -0.84,
+    "expected": -1.59
+   },
+   "6m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.4,
+    "expected": -2.0
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.36,
+    "expected": -3.16
+   },
+   "8m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.44,
+    "expected": -2.49
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.96,
+    "expected": -1.56
+   },
+   "8p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.56,
+    "expected": -1.56
+   },
+   "6s": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.56,
+    "expected": -2.16
+   },
+   "西": {
+    "deal_in_rate": 0.0,
+    "value_after": -0.84,
+    "expected": -0.84
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "8p",
+    "西"
+   ]
+  }
+ },
+ {
+  "id": "gen-031",
+  "round": "東4局",
+  "stage": "中盤",
+  "turn_number": 10,
+  "tiles_remaining": 30,
+  "dora_indicators": [
+   "7s"
+  ],
+  "hand": [
+   "1p",
+   "1p",
+   "1p",
+   "2p",
+   "3p",
+   "3p",
+   "3p",
+   "5p",
+   "6p",
+   "3s",
+   "4s",
+   "5s",
+   "南",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 18000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "南",
+    "q": 0.516
+   },
+   {
+    "tile": "白",
+    "q": 0.516
+   },
+   {
+    "tile": "2p",
+    "q": 0.216
+   },
+   {
+    "tile": "1p",
+    "q": -0.316
+   },
+   {
+    "tile": "3p",
+    "q": -0.488
+   },
+   {
+    "tile": "5p",
+    "q": -0.488
+   },
+   {
+    "tile": "5s",
+    "q": -0.488
+   },
+   {
+    "tile": "3s",
+    "q": -0.52
+   },
+   {
+    "tile": "6p",
+    "q": -0.552
+   },
+   {
+    "tile": "4s",
+    "q": -0.584
+   }
+  ],
+  "risk_by_tile": {
+   "1p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.96,
+    "expected": -2.02
+   },
+   "2p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.88,
+    "expected": -1.94
+   },
+   "3s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.84,
+    "expected": -1.9
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.92,
+    "expected": -1.98
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "南": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "白": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   }
+  }
+ },
+ {
+  "id": "gen-032",
+  "round": "東3局",
+  "stage": "後盤",
+  "turn_number": 15,
+  "tiles_remaining": 10,
+  "dora_indicators": [
+   "2m"
+  ],
+  "hand": [
+   "2p",
+   "3p",
+   "6p",
+   "6p",
+   "6p",
+   "2s",
+   "5s",
+   "5s",
+   "6s",
+   "6s",
+   "7s",
+   "9s",
+   "9s",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "西",
+    "q": 0.42
+   },
+   {
+    "tile": "2s",
+    "q": 0.12
+   },
+   {
+    "tile": "2p",
+    "q": -0.232
+   },
+   {
+    "tile": "3p",
+    "q": -0.296
+   },
+   {
+    "tile": "9s",
+    "q": -0.316
+   },
+   {
+    "tile": "5s",
+    "q": -0.424
+   },
+   {
+    "tile": "6s",
+    "q": -0.424
+   },
+   {
+    "tile": "6p",
+    "q": -0.488
+   },
+   {
+    "tile": "7s",
+    "q": -0.488
+   }
+  ],
+  "risk_by_tile": {
+   "2p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.48,
+    "expected": -1.54
+   },
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.56,
+    "expected": -1.62
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "2s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "7s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.96,
+    "expected": -2.02
+   },
+   "西": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   }
+  }
+ },
+ {
+  "id": "gen-033",
+  "round": "東3局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "白"
+  ],
+  "hand": [
+   "1m",
+   "2m",
+   "3m",
+   "3m",
+   "4m",
+   "4p",
+   "4p",
+   "5p",
+   "6p",
+   "7p",
+   "1s",
+   "1s",
+   "9s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 26000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 18000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "9s",
+    "q": 0.516
+   },
+   {
+    "tile": "1s",
+    "q": 0.484
+   },
+   {
+    "tile": "1m",
+    "q": 0.42
+   },
+   {
+    "tile": "4p",
+    "q": 0.216
+   },
+   {
+    "tile": "7p",
+    "q": 0.216
+   },
+   {
+    "tile": "3m",
+    "q": 0.12
+   },
+   {
+    "tile": "4m",
+    "q": 0.12
+   },
+   {
+    "tile": "5p",
+    "q": -0.232
+   },
+   {
+    "tile": "6p",
+    "q": -0.296
+   },
+   {
+    "tile": "2m",
+    "q": -0.328
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   },
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.6,
+    "expected": -1.66
+   },
+   "3m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   },
+   "4m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.48,
+    "expected": -1.54
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.56,
+    "expected": -1.62
+   },
+   "7p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "1s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.96,
+    "expected": -1.02
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   }
+  }
+ },
+ {
+  "id": "gen-035",
+  "round": "東3局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "4s"
+  ],
+  "hand": [
+   "1m",
+   "2m",
+   "2m",
+   "5m",
+   "4p",
+   "5p",
+   "5p",
+   "6p",
+   "6p",
+   "6p",
+   "6p",
+   "8s",
+   "9s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1m",
+    "q": 0.58
+   },
+   {
+    "tile": "9s",
+    "q": 0.42
+   },
+   {
+    "tile": "2m",
+    "q": 0.216
+   },
+   {
+    "tile": "5p",
+    "q": 0.088
+   },
+   {
+    "tile": "5m",
+    "q": 0.056
+   },
+   {
+    "tile": "8s",
+    "q": 0.024
+   },
+   {
+    "tile": "6p",
+    "q": -0.648
+   },
+   {
+    "tile": "4p",
+    "q": -0.712
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "5m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.12,
+    "expected": -1.18
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.08,
+    "expected": -2.14
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.08,
+    "expected": -1.14
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.0,
+    "expected": -2.06
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.16,
+    "expected": -1.22
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   }
+  }
+ },
+ {
+  "id": "gen-036",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 13,
+  "tiles_remaining": 18,
+  "dora_indicators": [
+   "1m"
+  ],
+  "hand": [
+   "4m",
+   "6m",
+   "8m",
+   "8m",
+   "1p",
+   "2p",
+   "3p",
+   "8p",
+   "1s",
+   "1s",
+   "1s",
+   "1s",
+   "6s",
+   "7s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 36000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": true
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "counterexample",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "4m",
+    "q": -0.088
+   },
+   {
+    "tile": "1s",
+    "q": -0.1
+   },
+   {
+    "tile": "8p",
+    "q": -0.28
+   },
+   {
+    "tile": "1p",
+    "q": -0.3
+   },
+   {
+    "tile": "6m",
+    "q": -0.44
+   },
+   {
+    "tile": "2p",
+    "q": -0.696
+   },
+   {
+    "tile": "3p",
+    "q": -1.176
+   },
+   {
+    "tile": "6s",
+    "q": -1.4
+   },
+   {
+    "tile": "7s",
+    "q": -1.432
+   },
+   {
+    "tile": "8m",
+    "q": -1.44
+   }
+  ],
+  "risk_by_tile": {
+   "4m": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.36,
+    "expected": -1.36
+   },
+   "6m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.2,
+    "expected": -1.8
+   },
+   "8m": {
+    "deal_in_rate": 0.07,
+    "value_after": -2.0,
+    "expected": -3.05
+   },
+   "1p": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.0,
+    "expected": -2.0
+   },
+   "2p": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.12,
+    "expected": -2.12
+   },
+   "3p": {
+    "deal_in_rate": 0.04,
+    "value_after": -2.12,
+    "expected": -2.72
+   },
+   "8p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.0,
+    "expected": -1.6
+   },
+   "1s": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.0,
+    "expected": -1.75
+   },
+   "6s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.2,
+    "expected": -3.0
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.24,
+    "expected": -3.04
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "4m",
+    "1p",
+    "2p"
+   ]
+  }
+ },
+ {
+  "id": "gen-039",
+  "round": "東2局",
+  "stage": "序盤",
+  "turn_number": 6,
+  "tiles_remaining": 46,
+  "dora_indicators": [
+   "中"
+  ],
+  "hand": [
+   "2m",
+   "2m",
+   "3m",
+   "3m",
+   "4m",
+   "4m",
+   "4p",
+   "6p",
+   "6p",
+   "8p",
+   "9s",
+   "9s",
+   "9s",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "白",
+    "q": 0.756
+   },
+   {
+    "tile": "9s",
+    "q": 0.676
+   },
+   {
+    "tile": "8p",
+    "q": 0.536
+   },
+   {
+    "tile": "6p",
+    "q": 0.376
+   },
+   {
+    "tile": "4p",
+    "q": 0.344
+   },
+   {
+    "tile": "2m",
+    "q": 0.152
+   },
+   {
+    "tile": "3m",
+    "q": 0.152
+   },
+   {
+    "tile": "4m",
+    "q": 0.152
+   }
+  ],
+  "risk_by_tile": {
+   "2m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "3m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "4m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.76,
+    "expected": -0.82
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.72,
+    "expected": -0.78
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.52,
+    "expected": -0.58
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.72,
+    "expected": -0.78
+   },
+   "白": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.62,
+    "expected": -0.68
+   }
+  }
+ },
+ {
+  "id": "gen-040",
+  "round": "東2局",
+  "stage": "中盤",
+  "turn_number": 9,
+  "tiles_remaining": 34,
+  "dora_indicators": [
+   "3m"
+  ],
+  "hand": [
+   "7m",
+   "8m",
+   "8m",
+   "9m",
+   "1p",
+   "4p",
+   "5p",
+   "6p",
+   "7p",
+   "6s",
+   "7s",
+   "8s",
+   "8s",
+   "8s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 26000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": true
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1p",
+    "q": 0.732
+   },
+   {
+    "tile": "5p",
+    "q": 0.168
+   },
+   {
+    "tile": "8m",
+    "q": 0.032
+   },
+   {
+    "tile": "6s",
+    "q": -0.056
+   },
+   {
+    "tile": "8s",
+    "q": -0.056
+   },
+   {
+    "tile": "9m",
+    "q": -0.1
+   },
+   {
+    "tile": "6p",
+    "q": -0.312
+   },
+   {
+    "tile": "4p",
+    "q": -0.792
+   },
+   {
+    "tile": "7p",
+    "q": -0.792
+   },
+   {
+    "tile": "7s",
+    "q": -0.984
+   },
+   {
+    "tile": "7m",
+    "q": -1.272
+   }
+  ],
+  "risk_by_tile": {
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.04,
+    "expected": -2.84
+   },
+   "8m": {
+    "deal_in_rate": 0.07,
+    "value_after": -0.16,
+    "expected": -1.21
+   },
+   "9m": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.0,
+    "expected": -1.75
+   },
+   "1p": {
+    "deal_in_rate": 0.05,
+    "value_after": 0.04,
+    "expected": -0.71
+   },
+   "4p": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.44,
+    "expected": -2.24
+   },
+   "5p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.04,
+    "expected": -1.04
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.04,
+    "expected": -1.64
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.44,
+    "expected": -2.24
+   },
+   "6s": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.72,
+    "expected": -1.32
+   },
+   "7s": {
+    "deal_in_rate": 0.12,
+    "value_after": -0.68,
+    "expected": -2.48
+   },
+   "8s": {
+    "deal_in_rate": 0.04,
+    "value_after": -0.72,
+    "expected": -1.32
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "5p"
+   ]
+  }
+ },
+ {
+  "id": "gen-041",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "6p"
+  ],
+  "hand": [
+   "1m",
+   "3m",
+   "5m",
+   "5m",
+   "5m",
+   "5m",
+   "6m",
+   "1s",
+   "2s",
+   "4s",
+   "5s",
+   "6s",
+   "北",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "北",
+    "q": 0.004
+   },
+   {
+    "tile": "白",
+    "q": -0.028
+   },
+   {
+    "tile": "1m",
+    "q": -0.188
+   },
+   {
+    "tile": "1s",
+    "q": -0.22
+   },
+   {
+    "tile": "5m",
+    "q": -0.488
+   },
+   {
+    "tile": "2s",
+    "q": -0.52
+   },
+   {
+    "tile": "3m",
+    "q": -0.552
+   },
+   {
+    "tile": "6m",
+    "q": -0.584
+   },
+   {
+    "tile": "4s",
+    "q": -0.872
+   },
+   {
+    "tile": "5s",
+    "q": -0.968
+   },
+   {
+    "tile": "6s",
+    "q": -0.968
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "3m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.88,
+    "expected": -1.94
+   },
+   "5m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.8,
+    "expected": -1.86
+   },
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.92,
+    "expected": -1.98
+   },
+   "1s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.84,
+    "expected": -1.9
+   },
+   "2s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.84,
+    "expected": -1.9
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.28,
+    "expected": -2.34
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.4,
+    "expected": -2.46
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.4,
+    "expected": -2.46
+   },
+   "北": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.56,
+    "expected": -1.62
+   },
+   "白": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.6,
+    "expected": -1.66
+   }
+  }
+ },
+ {
+  "id": "gen-042",
+  "round": "東2局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "4p"
+  ],
+  "hand": [
+   "3p",
+   "4p",
+   "5p",
+   "6p",
+   "7p",
+   "7p",
+   "8p",
+   "8p",
+   "8p",
+   "8p",
+   "9p",
+   "9p",
+   "6s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 21000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 32000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 35000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "9s",
+    "q": 1.38
+   },
+   {
+    "tile": "9p",
+    "q": 1.028
+   },
+   {
+    "tile": "6s",
+    "q": 0.92
+   },
+   {
+    "tile": "7p",
+    "q": 0.568
+   },
+   {
+    "tile": "3p",
+    "q": 0.536
+   },
+   {
+    "tile": "6p",
+    "q": 0.536
+   },
+   {
+    "tile": "4p",
+    "q": 0.216
+   },
+   {
+    "tile": "8p",
+    "q": 0.216
+   },
+   {
+    "tile": "5p",
+    "q": -0.024
+   }
+  ],
+  "risk_by_tile": {
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.52,
+    "expected": -0.58
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.22,
+    "expected": -1.28
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.52,
+    "expected": -0.58
+   },
+   "7p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.48,
+    "expected": -0.54
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   },
+   "9p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.28,
+    "expected": -0.34
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.04,
+    "expected": -0.1
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": 0.16,
+    "expected": 0.1
+   }
+  }
+ },
+ {
+  "id": "gen-043",
+  "round": "東3局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "5s"
+  ],
+  "hand": [
+   "6m",
+   "8m",
+   "1p",
+   "4p",
+   "4p",
+   "8p",
+   "8p",
+   "8p",
+   "9p",
+   "9p",
+   "9p",
+   "5s",
+   "7s",
+   "9s"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 34000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 18000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 19000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1p",
+    "q": 0.58
+   },
+   {
+    "tile": "8m",
+    "q": 0.568
+   },
+   {
+    "tile": "9s",
+    "q": 0.516
+   },
+   {
+    "tile": "6m",
+    "q": 0.44
+   },
+   {
+    "tile": "5s",
+    "q": 0.152
+   },
+   {
+    "tile": "7s",
+    "q": 0.152
+   },
+   {
+    "tile": "9p",
+    "q": -0.316
+   },
+   {
+    "tile": "4p",
+    "q": -0.424
+   },
+   {
+    "tile": "8p",
+    "q": -0.616
+   }
+  ],
+  "risk_by_tile": {
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.64,
+    "expected": -0.7
+   },
+   "8m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.48,
+    "expected": -0.54
+   },
+   "1p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.84,
+    "expected": -0.9
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.96,
+    "expected": -2.02
+   },
+   "9p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.96,
+    "expected": -2.02
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "7s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.0,
+    "expected": -1.06
+   },
+   "9s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.92,
+    "expected": -0.98
+   }
+  }
+ },
+ {
+  "id": "gen-044",
+  "round": "東3局",
+  "stage": "中盤",
+  "turn_number": 10,
+  "tiles_remaining": 30,
+  "dora_indicators": [
+   "1m"
+  ],
+  "hand": [
+   "1m",
+   "2m",
+   "2m",
+   "4m",
+   "5m",
+   "6m",
+   "7m",
+   "3p",
+   "5p",
+   "7p",
+   "8p",
+   "9p",
+   "8s",
+   "西"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 29000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 18000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse",
+   "counterexample"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "1m",
+    "q": 0.14
+   },
+   {
+    "tile": "西",
+    "q": -0.124
+   },
+   {
+    "tile": "4m",
+    "q": -0.216
+   },
+   {
+    "tile": "8p",
+    "q": -0.312
+   },
+   {
+    "tile": "8s",
+    "q": -0.344
+   },
+   {
+    "tile": "9p",
+    "q": -0.612
+   },
+   {
+    "tile": "7m",
+    "q": -0.696
+   },
+   {
+    "tile": "5p",
+    "q": -1.016
+   },
+   {
+    "tile": "5m",
+    "q": -1.048
+   },
+   {
+    "tile": "2m",
+    "q": -1.424
+   },
+   {
+    "tile": "7p",
+    "q": -1.88
+   },
+   {
+    "tile": "6m",
+    "q": -2.008
+   },
+   {
+    "tile": "3p",
+    "q": -2.04
+   }
+  ],
+  "risk_by_tile": {
+   "1m": {
+    "deal_in_rate": 0.03,
+    "value_after": -1.0,
+    "expected": -1.45
+   },
+   "2m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.98,
+    "expected": -3.03
+   },
+   "4m": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.52,
+    "expected": -1.52
+   },
+   "5m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.96,
+    "expected": -2.56
+   },
+   "6m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.96,
+    "expected": -3.76
+   },
+   "7m": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.52,
+    "expected": -2.12
+   },
+   "3p": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.0,
+    "expected": -3.8
+   },
+   "5p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.92,
+    "expected": -2.52
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.8,
+    "expected": -3.6
+   },
+   "8p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.64,
+    "expected": -1.64
+   },
+   "9p": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.64,
+    "expected": -2.39
+   },
+   "8s": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.08,
+    "expected": -1.68
+   },
+   "西": {
+    "deal_in_rate": 0.06,
+    "value_after": -0.88,
+    "expected": -1.78
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "4m",
+    "8p"
+   ]
+  }
+ },
+ {
+  "id": "gen-045",
+  "round": "東2局",
+  "stage": "中盤",
+  "turn_number": 11,
+  "tiles_remaining": 26,
+  "dora_indicators": [
+   "9p"
+  ],
+  "hand": [
+   "9m",
+   "9m",
+   "9m",
+   "1p",
+   "4p",
+   "5p",
+   "5p",
+   "6p",
+   "7p",
+   "8p",
+   "8p",
+   "1s",
+   "1s",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 22000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 36000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": true
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 36000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "白",
+    "q": 0.236
+   },
+   {
+    "tile": "1p",
+    "q": -0.244
+   },
+   {
+    "tile": "5p",
+    "q": -0.312
+   },
+   {
+    "tile": "8p",
+    "q": -0.312
+   },
+   {
+    "tile": "1s",
+    "q": -0.516
+   },
+   {
+    "tile": "9m",
+    "q": -0.74
+   },
+   {
+    "tile": "6p",
+    "q": -0.952
+   },
+   {
+    "tile": "4p",
+    "q": -1.752
+   },
+   {
+    "tile": "7p",
+    "q": -1.752
+   }
+  ],
+  "risk_by_tile": {
+   "9m": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.8,
+    "expected": -2.55
+   },
+   "1p": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.18,
+    "expected": -1.93
+   },
+   "4p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.64,
+    "expected": -3.44
+   },
+   "5p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.64,
+    "expected": -1.64
+   },
+   "6p": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.84,
+    "expected": -2.44
+   },
+   "7p": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.64,
+    "expected": -3.44
+   },
+   "8p": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.64,
+    "expected": -1.64
+   },
+   "1s": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.52,
+    "expected": -2.27
+   },
+   "白": {
+    "deal_in_rate": 0.03,
+    "value_after": -0.88,
+    "expected": -1.33
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "5p",
+    "8p"
+   ]
+  }
+ },
+ {
+  "id": "gen-047",
+  "round": "東2局",
+  "stage": "序盤",
+  "turn_number": 5,
+  "tiles_remaining": 50,
+  "dora_indicators": [
+   "3p"
+  ],
+  "hand": [
+   "4m",
+   "5m",
+   "6m",
+   "9m",
+   "7p",
+   "8p",
+   "8p",
+   "8p",
+   "4s",
+   "5s",
+   "6s",
+   "東",
+   "東",
+   "發"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 20000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 23000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "發",
+    "q": 0.996
+   },
+   {
+    "tile": "9m",
+    "q": 0.772
+   },
+   {
+    "tile": "7p",
+    "q": 0.472
+   },
+   {
+    "tile": "東",
+    "q": 0.132
+   },
+   {
+    "tile": "4s",
+    "q": 0.024
+   },
+   {
+    "tile": "6s",
+    "q": 0.024
+   },
+   {
+    "tile": "6m",
+    "q": -0.008
+   },
+   {
+    "tile": "5s",
+    "q": -0.072
+   },
+   {
+    "tile": "4m",
+    "q": -0.104
+   },
+   {
+    "tile": "5m",
+    "q": -0.104
+   },
+   {
+    "tile": "8p",
+    "q": -0.168
+   }
+  ],
+  "risk_by_tile": {
+   "4m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.32,
+    "expected": -1.38
+   },
+   "5m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.32,
+    "expected": -1.38
+   },
+   "6m": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.2,
+    "expected": -1.26
+   },
+   "9m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.6,
+    "expected": -0.66
+   },
+   "7p": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.6,
+    "expected": -0.66
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.4,
+    "expected": -1.46
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.16,
+    "expected": -1.22
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.28,
+    "expected": -1.34
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.16,
+    "expected": -1.22
+   },
+   "東": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.4,
+    "expected": -1.46
+   },
+   "發": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.32,
+    "expected": -0.38
+   }
+  }
+ },
+ {
+  "id": "gen-048",
+  "round": "東4局",
+  "stage": "中盤",
+  "turn_number": 10,
+  "tiles_remaining": 30,
+  "dora_indicators": [
+   "2p"
+  ],
+  "hand": [
+   "6m",
+   "7m",
+   "8m",
+   "1s",
+   "1s",
+   "2s",
+   "4s",
+   "4s",
+   "5s",
+   "6s",
+   "8s",
+   "8s",
+   "東",
+   "白"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 23000,
+    "riichi": true,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5s",
+      "riichi_discard": true
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "defense",
+   "reverse"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "白",
+    "q": 0.436
+   },
+   {
+    "tile": "東",
+    "q": -0.188
+   },
+   {
+    "tile": "8s",
+    "q": -0.376
+   },
+   {
+    "tile": "1s",
+    "q": -0.612
+   },
+   {
+    "tile": "5s",
+    "q": -0.664
+   },
+   {
+    "tile": "6s",
+    "q": -0.664
+   },
+   {
+    "tile": "2s",
+    "q": -0.792
+   },
+   {
+    "tile": "8m",
+    "q": -1.376
+   },
+   {
+    "tile": "4s",
+    "q": -1.88
+   },
+   {
+    "tile": "6m",
+    "q": -1.944
+   },
+   {
+    "tile": "7m",
+    "q": -2.104
+   }
+  ],
+  "risk_by_tile": {
+   "6m": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.88,
+    "expected": -3.68
+   },
+   "7m": {
+    "deal_in_rate": 0.12,
+    "value_after": -2.08,
+    "expected": -3.88
+   },
+   "8m": {
+    "deal_in_rate": 0.07,
+    "value_after": -1.92,
+    "expected": -2.97
+   },
+   "1s": {
+    "deal_in_rate": 0.05,
+    "value_after": -1.64,
+    "expected": -2.39
+   },
+   "2s": {
+    "deal_in_rate": 0.04,
+    "value_after": -1.64,
+    "expected": -2.24
+   },
+   "4s": {
+    "deal_in_rate": 0.12,
+    "value_after": -1.8,
+    "expected": -3.6
+   },
+   "5s": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.08,
+    "expected": -2.08
+   },
+   "6s": {
+    "deal_in_rate": 0.0,
+    "value_after": -2.08,
+    "expected": -2.08
+   },
+   "8s": {
+    "deal_in_rate": 0.0,
+    "value_after": -1.72,
+    "expected": -1.72
+   },
+   "東": {
+    "deal_in_rate": 0.06,
+    "value_after": -0.96,
+    "expected": -1.86
+   },
+   "白": {
+    "deal_in_rate": 0.008,
+    "value_after": -0.96,
+    "expected": -1.08
+   }
+  },
+  "reverse": {
+   "goal": "fold",
+   "prompt": "這局該轉守：找出手牌中對所有立直者都是現物的牌",
+   "answers": [
+    "5s",
+    "6s",
+    "8s"
+   ]
+  }
+ },
+ {
+  "id": "gen-051",
+  "round": "東4局",
+  "stage": "後盤",
+  "turn_number": 14,
+  "tiles_remaining": 14,
+  "dora_indicators": [
+   "3s"
+  ],
+  "hand": [
+   "3p",
+   "3p",
+   "8p",
+   "8p",
+   "4s",
+   "5s",
+   "5s",
+   "5s",
+   "5s",
+   "6s",
+   "南",
+   "西",
+   "中",
+   "中"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "西",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 31000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "中",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 26000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "東",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 25000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "3m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "5m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency",
+   "situation"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "南",
+    "q": 0.388
+   },
+   {
+    "tile": "西",
+    "q": 0.388
+   },
+   {
+    "tile": "3p",
+    "q": -0.424
+   },
+   {
+    "tile": "中",
+    "q": -0.444
+   },
+   {
+    "tile": "8p",
+    "q": -0.456
+   },
+   {
+    "tile": "6s",
+    "q": -0.648
+   },
+   {
+    "tile": "5s",
+    "q": -0.712
+   },
+   {
+    "tile": "4s",
+    "q": -0.888
+   }
+  ],
+  "risk_by_tile": {
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.72,
+    "expected": -1.78
+   },
+   "8p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.76,
+    "expected": -1.82
+   },
+   "4s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.3,
+    "expected": -2.36
+   },
+   "5s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.08,
+    "expected": -2.14
+   },
+   "6s": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.0,
+    "expected": -2.06
+   },
+   "南": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.08,
+    "expected": -1.14
+   },
+   "西": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.08,
+    "expected": -1.14
+   },
+   "中": {
+    "deal_in_rate": 0.004,
+    "value_after": -2.12,
+    "expected": -2.18
+   }
+  }
+ },
+ {
+  "id": "gen-052",
+  "round": "東1局",
+  "stage": "中盤",
+  "turn_number": 7,
+  "tiles_remaining": 42,
+  "dora_indicators": [
+   "5s"
+  ],
+  "hand": [
+   "5m",
+   "3p",
+   "3p",
+   "3p",
+   "3p",
+   "4p",
+   "4p",
+   "5p",
+   "5p",
+   "6p",
+   "7s",
+   "8s",
+   "8s",
+   "中"
+  ],
+  "players": [
+   {
+    "seat": "西",
+    "score": 33000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "白",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "6m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "南",
+    "score": 28000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "1s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "南",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "9p",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "北",
+    "score": 30000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "8p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "北",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "1m",
+      "riichi_discard": false
+     }
+    ]
+   },
+   {
+    "seat": "東",
+    "score": 27000,
+    "riichi": false,
+    "open_melds": [],
+    "river": [
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2p",
+      "riichi_discard": false
+     },
+     {
+      "tile": "2s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "7m",
+      "riichi_discard": false
+     },
+     {
+      "tile": "4s",
+      "riichi_discard": false
+     },
+     {
+      "tile": "發",
+      "riichi_discard": false
+     }
+    ]
+   }
+  ],
+  "tags": [
+   "efficiency"
+  ],
+  "legal_discards_by_q": [
+   {
+    "tile": "中",
+    "q": 1.124
+   },
+   {
+    "tile": "7s",
+    "q": 0.568
+   },
+   {
+    "tile": "5m",
+    "q": 0.472
+   },
+   {
+    "tile": "8s",
+    "q": 0.408
+   },
+   {
+    "tile": "4p",
+    "q": 0.12
+   },
+   {
+    "tile": "5p",
+    "q": 0.088
+   },
+   {
+    "tile": "3p",
+    "q": 0.056
+   },
+   {
+    "tile": "6p",
+    "q": 0.056
+   }
+  ],
+  "risk_by_tile": {
+   "5m": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.6,
+    "expected": -0.66
+   },
+   "3p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.12,
+    "expected": -1.18
+   },
+   "4p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.04,
+    "expected": -1.1
+   },
+   "5p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.08,
+    "expected": -1.14
+   },
+   "6p": {
+    "deal_in_rate": 0.004,
+    "value_after": -1.12,
+    "expected": -1.18
+   },
+   "7s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.48,
+    "expected": -0.54
+   },
+   "8s": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.68,
+    "expected": -0.74
+   },
+   "中": {
+    "deal_in_rate": 0.004,
+    "value_after": -0.16,
+    "expected": -0.22
+   }
+  }
+ }
+]

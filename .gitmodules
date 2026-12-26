@@ -1,6 +1,3 @@
-[submodule "external/Mortal"]
-	path = external/Mortal
-	url = https://github.com/Equim-chan/Mortal.git
 [submodule "external/akochan"]
 	path = external/akochan
 	url = https://github.com/critter-mj/akochan.git

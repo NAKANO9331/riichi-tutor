@@ -10,6 +10,7 @@ from datetime import datetime, timedelta, timezone
 MISTAKE_GAP = 0.5
 CATEGORIES = ["選擇良好", "選擇差異很小", "牌效問題", "防守失誤", "副露判斷", "評分有分歧"]
 STAGES = ["序盤", "中盤", "後盤"]
+SKILLS = ["牌效", "攻守", "場況"]
 ROLLING_WINDOW = 10
 DAILY_LIMIT = 60          # 「全部」時最多畫最近 60 天，避免柱子細到看不見
 WORST_LIMIT = 8
@@ -34,6 +35,22 @@ def _is_mistake(payload):
     )
 
 
+def _is_acceptable(payload):
+    """可接受的打法：與推薦相同、Q 差小於 0.5，或評分有分歧。"""
+    return not _is_mistake(payload)
+
+
+def _skill(payload):
+    """這一題主要考的能力：有人立直或防守失誤 → 攻守；後盤 → 場況；其餘 → 牌效。"""
+    if payload.get("category") == "防守失誤" or (payload.get("decision_context") or {}).get("riichi_opponents"):
+        return "攻守"
+    return "場況" if payload.get("stage") == "後盤" else "牌效"
+
+
+def _acceptance_rate(payloads):
+    return {"attempts": len(payloads), "acceptable_rate": _rate(sum(map(_is_acceptable, payloads)), len(payloads))}
+
+
 def _rate(part, whole):
     return round(part / whole, 4) if whole else None
 
@@ -54,13 +71,13 @@ def _stats(items):
         "average_gap": _mean(payload.get("q_gap") or 0 for payload in payloads),
         "mistake_rate": _rate(len(mistakes), attempts),
         "confident_mistakes": sum(
-            (payload.get("learner_reflection") or {}).get("confidence_from_1_to_5", 0) >= 4 for payload in mistakes
+            ((payload.get("learner_reflection") or {}).get("confidence_from_1_to_5") or 0) >= 4 for payload in mistakes
         ),
     }
 
 
 def summarize(events, mode="practice", days=None, now=None):
-    """events 為 learning_history.load_events 的結果（任意順序）。
+    """events 為 learner.history.load_events 的結果（任意順序）。
     mode：practice、battle 或 all；days：7、30 等最近天數，None 表示全部。"""
     now = (now or datetime.now(timezone.utc)).astimezone()
     timeline = sorted(
@@ -119,6 +136,18 @@ def summarize(events, mode="practice", days=None, now=None):
         "calm": _stats([event for event in decisions if not under_threat(event)]),
     }
 
+    payloads = [event["payload"] for event in decisions]
+    skills = [{"skill": skill, **_acceptance_rate([p for p in payloads if _skill(p) == skill])} for skill in SKILLS]
+    # 檢核題沒有解說；只和同一批新版練習題比較，舊紀錄沒有標記就不納入
+    marked = [p for p in payloads if "check_question" in p]
+    checks = {
+        "check": _acceptance_rate([p for p in marked if p["check_question"]]),
+        "guided": _acceptance_rate([p for p in marked if not p["check_question"]]),
+        "confidence_answers": sum(
+            (p.get("learner_reflection") or {}).get("confidence_from_1_to_5") is not None for p in marked
+        ),
+    }
+
     # 攻守證據：只有新版練習題有（risk_evaluation），舊紀錄沒有就略過
     evidence = [event["payload"]["risk_evaluation"] for event in decisions if event["payload"].get("risk_evaluation")]
     evidence_mistakes = [
@@ -134,7 +163,8 @@ def summarize(events, mode="practice", days=None, now=None):
     }
 
     worst = sorted(
-        (event for event in decisions if not _is_match(event["payload"])),
+        # 檢核題的答案不公布，不列進回看清單
+        (event for event in decisions if not _is_match(event["payload"]) and not event["payload"].get("check_question")),
         key=lambda event: float(event["payload"].get("q_gap") or 0),
         reverse=True,
     )[:WORST_LIMIT]
@@ -166,6 +196,8 @@ def summarize(events, mode="practice", days=None, now=None):
         "rolling": rolling,
         "categories": categories,
         "stages": stages,
+        "skills": skills,
+        "checks": checks,
         "threat": threat,
         "risk": risk,
         "calls": calls,

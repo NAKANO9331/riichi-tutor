@@ -1,1 +1,1 @@
-"""Layer 1: 決策引擎封裝，封裝 Mortal 的 Q 值輸出。"""
+"""決策引擎：VLOG-CQL 評分、akochan 攻守估計與 mjai 事件紀錄。"""
