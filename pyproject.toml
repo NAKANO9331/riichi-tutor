@@ -29,7 +29,7 @@ riichi-tutor = "riichi_tutor.app:main"
 where = ["src"]
 
 [tool.setuptools.package-data]
-"riichi_tutor.web" = ["static/*"]
+"riichi_tutor.web" = ["static/*", "static/vendor/*"]
 "riichi_tutor.agent" = ["bank/*.json", "skills/*.md"]
 
 [tool.pytest.ini_options]

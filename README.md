@@ -16,6 +16,7 @@
 - **檢核題**：每五題一題不給提示與答案，量學習者自己打的程度
 - **機器人對戰**：東風戰，終局統一複盤
 - **練習統計**：能力、錯誤類型、檢核題與一般題的對照
+- **介面翻譯**：可切換 English、日本語；選了才會載入 translate.js，並把介面文字送到 Microsoft 翻譯
 
 ## 架構
 
@@ -93,4 +94,4 @@ python3 -m riichi_tutor.agent.evals --quick --check docs/evals/agent_eval_quick.
 
 ## 致謝
 
-[akochan](https://github.com/critter-mj/akochan)（授權僅限非營利研究）· [pymahjong](https://github.com/Agony5757/mahjong)
+[akochan](https://github.com/critter-mj/akochan)（授權僅限非營利研究）· [pymahjong](https://github.com/Agony5757/mahjong) · [translate.js](https://github.com/xnx3/translate)（MIT）
