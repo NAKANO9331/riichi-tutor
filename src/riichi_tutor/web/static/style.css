@@ -1467,6 +1467,17 @@ body .hint-switches { display: none; }
   background: var(--card-bg);
   box-shadow: var(--shadow-card), 0 0 0 1px var(--panel-border);
 }
+.language-select {
+  height: 32px;
+  padding: 0 10px;
+  color: var(--label);
+  font: inherit;
+  font-weight: 500;
+  border: 0;
+  border-radius: 999px;
+  background: var(--card-bg);
+  box-shadow: var(--shadow-card), 0 0 0 1px var(--panel-border);
+}
 .account-actions .icon { width: 16px; height: 16px; color: var(--accent); }
 .auth-modal {
   position: fixed;

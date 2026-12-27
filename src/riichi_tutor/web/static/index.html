@@ -312,6 +312,11 @@
 
   <section id="home-screen" class="home-screen" aria-label="主頁">
     <div class="account-actions" aria-label="帳號">
+      <select id="language-select" class="language-select" aria-label="介面語言" title="選擇其他語言時，介面文字會送到 Microsoft 翻譯">
+        <option value="chinese_traditional" lang="zh-Hant">繁體中文</option>
+        <option value="english" lang="en">English</option>
+        <option value="japanese" lang="ja">日本語</option>
+      </select>
       <span id="account-status"></span>
       <button id="auth-open" type="button"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg>登入／註冊</button>
       <button id="auth-logout" type="button" hidden><svg class="icon" aria-hidden="true"><use href="#i-logout"/></svg>登出</button>
@@ -388,5 +393,6 @@
   </div>
 
   <script src="/static/app.js"></script>
+  <script src="/static/i18n.js"></script>
 </body>
 </html>
