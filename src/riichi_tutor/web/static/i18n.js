@@ -23,6 +23,15 @@
       和牌=Win
       供託=Riichi sticks
       牌效=Tile efficiency
+      一向聽=1-shanten
+      現物=Genbutsu
+      筋=Suji
+      暗槓=Closed kan
+      加槓=Added kan
+      明槓=Open kan
+      開槓=Call kan
+      槓=Kan
+      何切=What to discard
     `,
     japanese: `
       學習模式=練習モード
@@ -41,6 +50,15 @@
       和牌=和了
       供託=供託
       牌效=牌効率
+      一向聽=一向聴
+      現物=現物
+      筋=スジ
+      暗槓=暗槓
+      加槓=加槓
+      明槓=明槓
+      開槓=カンする
+      槓=カン
+      何切=何切る
     `,
   };
 
