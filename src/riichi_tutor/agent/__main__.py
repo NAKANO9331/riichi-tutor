@@ -1,7 +1,7 @@
 """終端機示範：python3 -m riichi_tutor.agent [--auto 5] [--live] [--trace]
 
 --auto N  由模擬學習者自動作答 N 題（不加則互動作答）
---live    使用 Gemini（需要 GEMINI_API_KEY；模型由 GEMINI_MODEL 指定）
+--live    使用真正的模型（由 COACH_MODEL 指定，例如 openai:gpt-6-luna；未設定時用 Gemini）
 --trace   印出每題 agent 的決策紀錄（模型回合、工具呼叫、違規與 fallback）
 --state DIR  把學習者資料、錯誤紀錄與進化版本存到 DIR，並啟用自進化（預設只存在記憶體、不進化）
 
@@ -14,7 +14,6 @@ from __future__ import annotations
 
 import argparse
 import json
-import os
 from pathlib import Path
 
 from . import position as pos
@@ -95,11 +94,12 @@ def main():
         status(evolution)
         return
     if args.live:
-        if not os.getenv("GEMINI_API_KEY"):
-            raise SystemExit("--live 需要設定 GEMINI_API_KEY")
-        from .llm import GeminiLLM
+        from .. import models as providers
+        if not providers.key():
+            raise SystemExit(f"--live 需要設定 {providers.KEYS[providers.spec()[0]]}")
+        from .llm import make_llm
         from .repair import CircuitBreaker
-        models = LiveModels(CircuitBreaker(GeminiLLM(max_retries=1)))
+        models = LiveModels(CircuitBreaker(make_llm(max_retries=1)))
     else:
         models = OfflineModels()
     coach = Coach(models=models, seed=args.seed, **extra)

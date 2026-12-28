@@ -120,6 +120,8 @@ class AgentLoop:
                     return use_fallback("超過工具呼叫上限")
                 results = self._run_tools(response.tool_uses, ctx, ledger, log)
                 tool_calls += len(response.tool_uses)
+                if turns >= self.limits.max_turns - 2:               # 快用完輪數還在查：提醒直接作答，避免整篇改用範本
+                    results[-1]["content"] += "\n[提示] 資料已經足夠，下一則請直接輸出完整內容，不要再呼叫工具。"
                 messages.append({"role": "user", "content": results})
                 continue
 

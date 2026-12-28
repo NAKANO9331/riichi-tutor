@@ -67,7 +67,7 @@
 ```bash
 python3 -m riichi_tutor.agent --auto 5 --trace     # 模擬學習者作答 5 題，印出決策紀錄
 python3 -m riichi_tutor.agent                       # 自己作答
-GEMINI_API_KEY=... python3 -m riichi_tutor.agent --live   # 改用 Gemini（GEMINI_MODEL 指定模型）
+COACH_MODEL=openai:gpt-6-luna OPENAI_API_KEY=... python3 -m riichi_tutor.agent --live   # 改用真正的模型
 python3 -m riichi_tutor.agent --state data/agent    # 保存進度並啟用自進化
 python3 -m riichi_tutor.agent --state data/agent --status            # 目前版本、學會的句型、待核准提案
 python3 -m riichi_tutor.agent --state data/agent --propose           # 找更好的出題參數（只產生提案）

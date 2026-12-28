@@ -1,7 +1,6 @@
 """HTTP 端點。"""
 import asyncio
 import copy
-import os
 import secrets
 import sqlite3
 import time
@@ -13,7 +12,8 @@ from ..agent import live as coach
 from ..agent.feedback import FailureLog
 from ..coaching.builtin import offline_analysis
 from ..coaching.payload import analysis_payload
-from ..coaching.writer import DEFAULT_GEMINI_MODEL, analyze_position_api, explain_decision, generate_match_analysis
+from .. import models
+from ..coaching.writer import analyze_position_api, explain_decision, generate_match_analysis
 from ..game.constants import ACTION_NAMES, BATTLE_MODE, PRACTICE_MODE, WIND_NAMES
 from ..game.rules import tile_code
 from ..game.session import (
@@ -70,8 +70,8 @@ async def api_health(request):
     return JSONResponse(
         {
             "ok": True,
-            "model": DEFAULT_GEMINI_MODEL,
-            "gemini_configured": bool(os.getenv("GEMINI_API_KEY", "").strip()),
+            "model": models.spec()[1] if models.key() else None,
+            "coach_configured": bool(models.key()),
         }
     )
 

@@ -216,7 +216,7 @@ def build_tools(backend, learners=None) -> ToolRegistry:
 
 
 PRE_REVEAL = ("get_position", "safety_facts", "learner_profile", "load_skill")
-POST_REVEAL = ("analyze_discards", "safety_facts", "tile_efficiency", "learner_profile", "load_skill")
+POST_REVEAL = ("analyze_discards", "safety_facts", "tile_efficiency")          # 寫法直接寫在提示裡；學習者資料與技能檔對單題解說沒有幫助，只會多花 token
 
 
 def compact(value: Any) -> str:

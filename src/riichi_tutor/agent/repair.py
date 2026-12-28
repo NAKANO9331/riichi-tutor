@@ -16,6 +16,7 @@ from typing import Callable
 
 from . import claims as claim_check
 from .hooks import NumberGrounding
+from .prose import clean
 
 # ---------------------------------------------------------------- 解說自動修正
 
@@ -40,7 +41,7 @@ def corrected(verdict, following: str = "") -> str | None:
     claim, actual = verdict.claim, verdict.actual
     if claim.kind == "label":                    # 標籤貼錯牌：拿掉標籤，名次與 Q 值保留
         return re.sub(r"\s*[（(][^（(]*[）)]$", "", claim.text)
-    if actual is None or claim.rule:
+    if actual is None or claim.rule or claim.shared:
         return None
     if claim.kind in ("q_value", "gap", "deal_in", "rank", "turn"):
         value = claim.text.rstrip("% ")
@@ -53,9 +54,11 @@ def corrected(verdict, following: str = "") -> str | None:
             return re.sub(claim_check.TILE + r"$", at_rank["tile"], claim.text)
         return _number(claim.text, float(rank), last=False)
     if claim.kind in ("shanten", "now_shanten"):
-        return re.sub(r"\d\s*向聽|聽牌", "聽牌" if actual == 0 else f"{actual} 向聽", claim.text)
+        return re.sub(r"[\d一二兩三四五六]\s*向聽|聽牌", "聽牌" if actual == 0 else f"{actual} 向聽", claim.text)
     if claim.kind == "acceptance":
-        return re.sub(r"\d+\s*種\s*\d+\s*枚", f"{actual[0]} 種 {actual[1]} 枚", claim.text)
+        return re.sub(r"\d+\s*種[\s、，,共合計有效進張牌]*\d+\s*枚", f"{actual[0]} 種 {actual[1]} 枚", claim.text)
+    if claim.kind == "accept_tiles":
+        return claim.text[:re.search(claim_check.TILE, claim.text).start()] + "、".join(actual)
     if claim.kind in ("severity", "category"):
         return claim.text.replace(claim.value, str(actual))
     if claim.kind in ("recommended", "played"):
@@ -86,6 +89,7 @@ def autofix(text: str, ctx, rules=()) -> tuple[str | None, list[dict]]:
     """回傳（修好的文字或 None, 修改紀錄）。只處理事實錯誤；呼叫端必須再跑一次所有 hook。"""
     if ctx.position is None:
         return None, []
+    text = clean(text)                  # 驗證時的位置以清過粗體的文字為準
     original, edits = text, []
     grounding = NumberGrounding()
     for _ in range(MAX_EDITS + 1):

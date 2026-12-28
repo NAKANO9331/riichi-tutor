@@ -3,18 +3,19 @@
 agent 內部統一使用這種內容區塊，換模型服務時只改轉接的類別：
   {"type": "text", "text": ...} 與 {"type": "tool_use", "id": ..., "name": ..., "input": {...}}
 
-GeminiLLM：真正呼叫 Gemini。系統指示與工具定義每次都相同並放在最前面，重複的前綴由服務端自動快取；
+GeminiLLM、OpenAILLM、CompatibleLLM：真正呼叫模型，由 make_llm() 依 COACH_MODEL 選擇。系統指示與工具定義每次都相同並放在最前面，重複的前綴由服務端自動快取；
 暫時性錯誤以指數退避重試。
 ScriptedLLM：離線替身，用規則產生同樣格式的回應，讓整個 harness 在沒有 API key 時也能測試。
 """
 from __future__ import annotations
 
-import itertools
+import json
 import os
-import random
 import time
 from dataclasses import dataclass, field
 from typing import Callable
+
+from .. import models
 
 DEFAULT_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
@@ -64,17 +65,7 @@ class GeminiLLM(LLM):
 
     def complete(self, system, messages, tools=None, max_tokens=1500) -> LLMResponse:
         body = self.request(system, messages, tools, max_tokens)
-        for attempt in itertools.count():
-            try:
-                response = self.client.models.generate_content(**body)
-                break
-            except Exception as error:  # noqa: BLE001  只重試暫時性錯誤：限流、伺服器錯誤、連線中斷
-                code = getattr(error, "code", None)
-                transient = code == 429 or isinstance(code, int) and code >= 500 or "Timeout" in type(error).__name__ \
-                    or "Connect" in type(error).__name__
-                if not transient or attempt >= self.max_retries:
-                    raise
-                self.sleep(self.base_delay * 2 ** attempt * (1 + random.random() * 0.25))
+        response = models.with_retry(lambda: self.client.models.generate_content(**body), self.max_retries, self.base_delay, self.sleep)
         candidate = response.candidates[0] if response.candidates else None
         parts = (candidate.content.parts if candidate and candidate.content else None) or []
         content = []
@@ -115,6 +106,115 @@ def to_contents(messages: list[dict]) -> list[dict]:
                                                     "response": {"error" if block.get("is_error") else "result": block["content"]}}})
         contents.append({"role": "model" if message["role"] == "assistant" else "user", "parts": parts or [{"text": ""}]})
     return contents
+
+
+class HttpLLM(LLM):
+    """以 HTTP 呼叫的供應商共用這個外殼；http 可注入（測試用）。"""
+    provider, path = "", ""
+
+    def __init__(self, model: str, api_key: str = "", http=None, max_retries: int = 3, base_delay: float = 1.0,
+                 sleep: Callable[[float], None] = time.sleep):
+        self.model, self.api_key, self.http = model, api_key or os.getenv(models.KEYS[self.provider], ""), http
+        self.max_retries, self.base_delay, self.sleep = max_retries, base_delay, sleep
+        self.name = f"{self.provider}:{model}"
+
+    def complete(self, system, messages, tools=None, max_tokens=1500) -> LLMResponse:
+        body = self.request(system, messages, tools, max_tokens)
+        data = models.with_retry(lambda: models.post(self.provider, self.path, body, self.api_key, self.http),
+                                 self.max_retries, self.base_delay, self.sleep)
+        content, usage = self.parse(data)
+        used_tools = any(block["type"] == "tool_use" for block in content)
+        return LLMResponse(content, "tool_use" if used_tools else "end_turn", usage)
+
+
+def _blocks(message: dict) -> list[dict]:
+    content = message["content"]
+    return [{"type": "text", "text": content}] if isinstance(content, str) else content
+
+
+def _arguments(value: str) -> dict:
+    """模型偶爾會給不合法的 JSON；交給工具層回報參數錯誤，不中斷整題。"""
+    try:
+        parsed = json.loads(value or "{}")
+    except ValueError:
+        parsed = None
+    return parsed if isinstance(parsed, dict) else {"_invalid_arguments": value}
+
+
+class OpenAILLM(HttpLLM):
+    """OpenAI Responses API。推理機型的工具呼叫只能走這個端點，而且同一輪的推理項目要連同工具呼叫原樣送回。"""
+    provider, path = "openai", "/responses"
+
+    def request(self, system, messages, tools, max_tokens) -> dict:
+        items: list[dict] = []
+        for message in messages:
+            raw = next((b["raw"] for b in _blocks(message) if b.get("raw")), None)
+            if raw:
+                items += raw
+                continue
+            for block in _blocks(message):
+                if block["type"] == "text":
+                    items.append({"role": message["role"], "content": block["text"]})
+                elif block["type"] == "tool_use":
+                    items.append({"type": "function_call", "call_id": block["id"], "name": block["name"],
+                                  "arguments": json.dumps(block["input"], ensure_ascii=False)})
+                elif block["type"] == "tool_result":
+                    items.append({"type": "function_call_output", "call_id": block["tool_use_id"], "output": str(block["content"])})
+        body = {"model": self.model, "instructions": system, "input": items, "max_output_tokens": max_tokens}
+        if models.is_reasoning(self.model):
+            body |= {"reasoning": {"effort": os.getenv("COACH_REASONING", "low")}, "max_output_tokens": max_tokens * 2}
+        if tools:
+            body["tools"] = [{"type": "function", "name": t["name"], "description": t["description"], "parameters": t["input_schema"],
+                              "strict": False} for t in tools]
+        return body
+
+    def parse(self, data):
+        if data.get("status") == "incomplete":            # 半句解說或半份工具參數都不能用
+            raise ValueError("回覆超過輸出上限，內容不完整")
+        content = []
+        if text := models.output_text(data):
+            content.append({"type": "text", "text": text})
+        for item in data["output"]:
+            if item["type"] == "function_call":
+                content.append({"type": "tool_use", "id": item["call_id"], "name": item["name"], "input": _arguments(item["arguments"])})
+        if content and content[-1]["type"] == "tool_use":
+            content[-1]["raw"] = data["output"]
+        used = data.get("usage") or {}
+        return content, {"input_tokens": used.get("input_tokens", 0), "output_tokens": used.get("output_tokens", 0),
+                         "cached_tokens": (used.get("input_tokens_details") or {}).get("cached_tokens", 0)}
+
+
+class CompatibleLLM(HttpLLM):
+    """任何 OpenAI 相容的 chat completions 服務（DeepSeek、vLLM、Ollama…）。"""
+    provider, path = "compatible", "/chat/completions"
+
+    def request(self, system, messages, tools, max_tokens) -> dict:
+        out = [{"role": "system", "content": system}]
+        for message in messages:
+            blocks = _blocks(message)
+            out += [{"role": "tool", "tool_call_id": b["tool_use_id"], "content": str(b["content"])} for b in blocks if b["type"] == "tool_result"]
+            text = "".join(b["text"] for b in blocks if b["type"] == "text")
+            calls = [{"id": b["id"], "type": "function", "function": {"name": b["name"], "arguments": json.dumps(b["input"], ensure_ascii=False)}}
+                     for b in blocks if b["type"] == "tool_use"]
+            if text or calls:
+                out.append({"role": message["role"], "content": text, **({"tool_calls": calls} if calls else {})})
+        body = {"model": self.model, "messages": out, "max_tokens": max_tokens}
+        if tools:
+            body["tools"] = [{"type": "function", "function": {"name": t["name"], "description": t["description"], "parameters": t["input_schema"]}} for t in tools]
+        return body
+
+    def parse(self, data):
+        message, used = data["choices"][0]["message"], data.get("usage") or {}
+        content = [{"type": "text", "text": message["content"]}] if message.get("content") else []
+        content += [{"type": "tool_use", "id": c["id"], "name": c["function"]["name"], "input": _arguments(c["function"]["arguments"])}
+                    for c in message.get("tool_calls") or []]
+        return content, {"input_tokens": used.get("prompt_tokens", 0), "output_tokens": used.get("completion_tokens", 0),
+                         "cached_tokens": (used.get("prompt_tokens_details") or {}).get("cached_tokens", 0)}
+
+
+def make_llm(**options) -> LLM:
+    provider, model = models.spec()
+    return {"google": GeminiLLM, "openai": OpenAILLM, "compatible": CompatibleLLM}[provider](model=model, **options)
 
 
 class ScriptedLLM(LLM):

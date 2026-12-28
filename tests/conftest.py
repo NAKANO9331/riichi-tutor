@@ -3,4 +3,5 @@ import os
 import tempfile
 
 os.environ["RIICHI_TUTOR_DB"] = os.path.join(tempfile.mkdtemp(), "learning.sqlite3")
-os.environ.pop("GEMINI_API_KEY", None)
+for _name in ("GEMINI_API_KEY", "OPENAI_API_KEY", "COACH_API_KEY", "COACH_MODEL"):
+    os.environ.pop(_name, None)
