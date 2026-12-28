@@ -72,7 +72,7 @@ bash scripts/build_akochan.sh           # 選用：攻守估計，需編譯
 riichi-tutor                            # http://127.0.0.1:7860
 ```
 
-文字教練為選用：把 `GEMINI_API_KEY` 設成環境變數；沒有金鑰時使用內建解說。其他環境變數：`GEMINI_MODEL`（模型）、`RIICHI_TUTOR_DB`（學習紀錄位置）、`PORT`（預設 7860）。
+文字教練為選用：設定 `COACH_MODEL`（供應商:模型）與對應的金鑰，例如 `openai:gpt-6-luna` 搭配 `OPENAI_API_KEY`；也支援 `google`，以及 OpenAI 相容服務 `compatible`（另設 `COACH_BASE_URL`、`COACH_API_KEY`）。沒有設定 `COACH_MODEL` 時使用 Gemini（`GEMINI_API_KEY`、`GEMINI_MODEL`）；沒有金鑰時使用內建解說。其他環境變數：`RIICHI_TUTOR_DB`（學習紀錄位置）、`PORT`（預設 7860）。
 
 ```bash
 pytest                                                                                  # 全部測試
@@ -90,7 +90,9 @@ python3 -m riichi_tutor.agent.evals --quick --check docs/evals/agent_eval_quick.
 - 自修復：99.6% 的錯誤解說就地修好，其餘換成內建解說
 - 理由評分：與人工標註一致率 91.7%（24 筆，由開發者標註）
 
-以上用注入錯誤的模擬模型測得，尚未用真的 Gemini 大量驗證。設計與限制見 [docs/agent.md](docs/agent.md)，完整數字見 [docs/evals](docs/evals/agent_eval.md)。
+以上用注入錯誤的模擬模型測得，完整數字見 [模擬評測](docs/evals/agent_eval.md)。
+
+另以真實模型 gpt-6-luna 寫 500 篇解說（100 個局面各 5 次）：通過 499 篇（99.8%），核對範圍內沒有錯誤說法。方法與限制見 [真實模型評測](docs/evals/real_model.md)。設計見 [docs/agent.md](docs/agent.md)。
 
 ## 致謝
 
