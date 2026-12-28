@@ -1,17 +1,12 @@
-"""文字教練：請 Gemini 寫解說，核對後才交給學習者；失敗時改用內建解說。"""
+"""文字教練：請語言模型寫解說，核對後才交給學習者；失敗時改用內建解說。"""
 import json
-import os
 import sqlite3
 
-from google import genai
-from google.genai import types
-
+from .. import models
 from ..agent import live as coach
 from ..agent.feedback import FailureLog
 from .builtin import offline_analysis
 from ..learner.history import DATABASE_PATH
-
-DEFAULT_GEMINI_MODEL = os.getenv("GEMINI_MODEL", "gemini-3.8-flash")
 
 
 def generate_analysis(payload):
@@ -42,7 +37,7 @@ def log_coach_issues(payload, result):
 
 def write_analysis(payload, feedback=None):
     """請文字教練寫一版解說；feedback 帶著上一版與核對出的問題。未設定金鑰或服務失敗時回傳 None。"""
-    key = os.getenv("GEMINI_API_KEY", "").strip()
+    key = models.key()
     if not key:
         return None
 
@@ -79,58 +74,22 @@ def write_analysis(payload, feedback=None):
         prompt += f"\n\n你上一版的解說：\n{feedback['draft']}\n\n{feedback['message']}"
 
     try:
-        client = genai.Client(api_key=key)
-        response = client.models.generate_content(
-            model=DEFAULT_GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                temperature=0.35,
-                max_output_tokens=8192,
-                thinking_config=types.ThinkingConfig(
-                    thinking_level="low",
-                    include_thoughts=False,
-                ),
-                response_mime_type="application/json",
-                response_json_schema={
-                    "type": "object",
-                    "properties": {
-                        "summary": {"type": "string"},
-                        "candidates": {"type": "string"},
-                        "efficiency": {"type": "string"},
-                        "defense": {"type": "string"},
-                        "next_turn": {"type": "string"},
-                        "reflection": {"type": "string"},
-                    },
-                    "required": [
-                        "summary",
-                        "candidates",
-                        "efficiency",
-                        "defense",
-                        "next_turn",
-                        "reflection",
-                    ],
-                    "additionalProperties": False,
-                },
-                system_instruction=(
-                    "你是專精日式立直麻將、牌效與攻守判斷的教學教練。"
-                    "你的任務是根據可見資料解釋決策，不是重複數據，也不能聲稱知道暗牌或模型未提供的因果。"
-                ),
+        data = models.generate_json(
+            system=(
+                "你是專精日式立直麻將、牌效與攻守判斷的教學教練。"
+                "你的任務是根據可見資料解釋決策，不是重複數據，也不能聲稱知道暗牌或模型未提供的因果。"
             ),
+            prompt=prompt, temperature=0.35, max_tokens=8192,
+            schema=models.fields("summary", "candidates", "efficiency", "defense", "next_turn", "reflection"),
         )
-        if response.text:
-            data = json.loads(response.text)
-            return (
-                f"### 判斷摘要\n{data['summary'].strip()}\n\n"
-                f"### 候選比較\n{data['candidates'].strip()}\n\n"
-                f"### 牌效分析\n{data['efficiency'].strip()}\n\n"
-                f"### 攻守與場況\n{data['defense'].strip()}\n\n"
-                f"### 下一巡思考\n{data['next_turn'].strip()}\n\n"
-                f"### 反思題\n{data['reflection'].strip()}"
-            )
-        finish_reason = "未知"
-        if response.candidates:
-            finish_reason = str(response.candidates[0].finish_reason)
-        print(f"[analysis] 沒有回傳完整文字：{finish_reason}；改用內建解說", flush=True)
+        return (
+            f"### 判斷摘要\n{data['summary'].strip()}\n\n"
+            f"### 候選比較\n{data['candidates'].strip()}\n\n"
+            f"### 牌效分析\n{data['efficiency'].strip()}\n\n"
+            f"### 攻守與場況\n{data['defense'].strip()}\n\n"
+            f"### 下一巡思考\n{data['next_turn'].strip()}\n\n"
+            f"### 反思題\n{data['reflection'].strip()}"
+        )
     except Exception as error:
         # 錯誤訊息可能含服務與模型名稱，只寫進伺服器日誌；學習者照樣拿到內建摘要
         print(f"[analysis] {type(error).__name__}: {str(error).replace(key, '***')[:500]}；改用內建解說", flush=True)
@@ -157,7 +116,7 @@ def offline_match_analysis(history, result):
 
 
 def generate_match_analysis(history, result):
-    key = os.getenv("GEMINI_API_KEY", "").strip()
+    key = models.key()
     if not key:
         return offline_match_analysis(history, result)
 
@@ -199,59 +158,23 @@ def generate_match_analysis(history, result):
     )
 
     try:
-        client = genai.Client(api_key=key)
-        response = client.models.generate_content(
-            model=DEFAULT_GEMINI_MODEL,
-            contents=prompt,
-            config=types.GenerateContentConfig(
-                temperature=0.3,
-                max_output_tokens=4096,
-                thinking_config=types.ThinkingConfig(
-                    thinking_level="low",
-                    include_thoughts=False,
-                ),
-                response_mime_type="application/json",
-                response_json_schema={
-                    "type": "object",
-                    "properties": {
-                        "overview": {"type": "string"},
-                        "strengths": {"type": "string"},
-                        "key_turns": {"type": "string"},
-                        "defense": {"type": "string"},
-                        "training_plan": {"type": "string"},
-                        "reflection": {"type": "string"},
-                    },
-                    "required": [
-                        "overview",
-                        "strengths",
-                        "key_turns",
-                        "defense",
-                        "training_plan",
-                        "reflection",
-                    ],
-                    "additionalProperties": False,
-                },
-                system_instruction=(
-                    "你是專精日式立直麻將、牌效與攻守判斷的教學教練。"
-                    "你只能根據提供的可見資訊複盤整場對局，不能聲稱知道暗牌或資料未提供的結果。"
-                ),
+        data = models.generate_json(
+            system=(
+                "你是專精日式立直麻將、牌效與攻守判斷的教學教練。"
+                "你只能根據提供的可見資訊複盤整場對局，不能聲稱知道暗牌或資料未提供的結果。"
             ),
+            prompt=prompt, temperature=0.3, max_tokens=4096,
+            schema=models.fields("overview", "strengths", "key_turns", "defense", "training_plan", "reflection"),
         )
-        if response.text:
-            data = json.loads(response.text)
-            text = (
-                f"### 整場總評\n{data['overview'].strip()}\n\n"
-                f"### 做得好的地方\n{data['strengths'].strip()}\n\n"
-                f"### 關鍵巡目\n{data['key_turns'].strip()}\n\n"
-                f"### 攻守判斷\n{data['defense'].strip()}\n\n"
-                f"### 下次練習重點\n{data['training_plan'].strip()}\n\n"
-                f"### 反思題\n{data['reflection'].strip()}"
-            )
-            return coach.ground_numbers(coach.normalize_names(text), {"result": result, "decisions": decisions})
-        finish_reason = "未知"
-        if response.candidates:
-            finish_reason = str(response.candidates[0].finish_reason)
-        print(f"[match-analysis] 沒有回傳完整複盤：{finish_reason}；改用內建摘要", flush=True)
+        text = (
+            f"### 整場總評\n{data['overview'].strip()}\n\n"
+            f"### 做得好的地方\n{data['strengths'].strip()}\n\n"
+            f"### 關鍵巡目\n{data['key_turns'].strip()}\n\n"
+            f"### 攻守判斷\n{data['defense'].strip()}\n\n"
+            f"### 下次練習重點\n{data['training_plan'].strip()}\n\n"
+            f"### 反思題\n{data['reflection'].strip()}"
+        )
+        return coach.ground_numbers(coach.normalize_names(text), {"result": result, "decisions": decisions})
     except Exception as error:
         print(f"[match-analysis] {type(error).__name__}: {str(error).replace(key, '***')[:500]}；改用內建摘要", flush=True)
     return offline_match_analysis(history, result)
@@ -263,6 +186,6 @@ def analyze_position_api(payload):
     analysis = generate_analysis(payload)
     return {
         "ok": True,
-        "model": DEFAULT_GEMINI_MODEL,
+        "model": models.spec()[1],
         "analysis": analysis,
     }

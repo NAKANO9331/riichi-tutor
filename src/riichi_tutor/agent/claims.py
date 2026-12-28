@@ -20,7 +20,7 @@ import re
 from dataclasses import dataclass
 
 from . import position as pos
-from . import tiles
+from . import prose, tiles
 
 TILE = r"(?:赤)?(?:[1-9][mps]|東|南|西|北|白|發|中)"
 NEG = r"(不是|並非|不算|不屬於|並不是)"
@@ -36,6 +36,7 @@ class Claim:
     negated: bool = False
     span: tuple = (0, 0)        # 在原文中的位置（自修復用）
     rule: str | None = None     # 由哪條自學句型抽出；內建句型為 None
+    shared: bool = False        # 同一段文字同時說好幾張牌：改數字會讓另一張變成錯的，只能刪句
 
 
 @dataclass
@@ -122,7 +123,23 @@ def extract(text: str, rules=()) -> list[Claim]:
         for claim in rule.extract(text):
             if not any(a < claim.span[1] and claim.span[0] < b for a, b in covered):
                 claims.append(claim)
-    return claims
+    return _merge(claims, text)
+
+
+def _merge(claims: list[Claim], text: str) -> list[Claim]:
+    """加上自然句子的說法。同一段文字兩邊都認得時以固定句型為準；唯獨「差距」要看主詞才知道是哪張牌。"""
+    overlap = lambda a, b: a[0] < b[1] and b[0] < a[1]                             # noqa: E731
+    out = list(claims)
+    for kind, tile, value, raw, span, negated, shared in prose.scan(text):
+        same = [c for c in claims if overlap(c.span, span) and c.kind == kind]
+        if kind == "gap" and same and same[0].tile is None:
+            same[0].tile = tiles.base(tile)
+        if same or kind == "rank_line" and any(overlap(c.span, span) and c.kind == "rank" for c in claims):
+            continue
+        claim = Claim(kind, tiles.base(tile), value, raw, negated=negated, shared=shared)
+        claim.span = span
+        out.append(claim)
+    return out
 
 
 def _close(raw: str, actual: float) -> bool:
@@ -163,7 +180,7 @@ def verify(claims: list[Claim], position: dict, chosen: str | None = None, toler
         if claim.tile is not None and claim.kind in ("rank_line", "q_value", "label") and claim.tile not in q:
             verdicts.append(Verdict(claim, False, f"{claim.tile} 不是可打出的牌"))
             continue
-        if claim.tile is not None and claim.kind in ("shanten", "acceptance") and claim.tile not in hand:
+        if claim.tile is not None and claim.kind in ("shanten", "acceptance", "accept_tiles") and claim.tile not in hand:
             verdicts.append(Verdict(claim, False, f"手牌沒有 {claim.tile}"))
             continue
         if claim.kind in ("genbutsu", "suji"):
@@ -191,6 +208,9 @@ def verify(claims: list[Claim], position: dict, chosen: str | None = None, toler
             eff = pos.efficiency(position, claim.tile)
             actual = (eff["kinds"], eff["count"])
             verdicts.append(Verdict(claim, actual == claim.value, f"{actual[0]} 種 {actual[1]} 枚", actual))
+        elif claim.kind == "accept_tiles":
+            actual = [t["tile"] if isinstance(t, dict) else t for t in pos.efficiency(position, claim.tile)["tiles"]]
+            verdicts.append(Verdict(claim, {tiles.base(t) for t in claim.value} == {tiles.base(t) for t in actual}, "、".join(actual), actual))
         elif claim.kind == "deal_in":
             if claim.tile not in risk:
                 verdicts.append(Verdict(claim, False, "沒有這張牌的放銃率估計"))
@@ -229,6 +249,8 @@ def verify(claims: list[Claim], position: dict, chosen: str | None = None, toler
                                     q[claim.tile]))
         elif claim.kind == "gap":
             actual = order[0]["q"] - q[claim.tile] if claim.tile in q else diag()["q_gap"]
+            if claim.tile == order[0]["tile"] and chosen is not None:     # 主詞是首選時，說的是首選與你的選擇相差多少
+                actual = order[0]["q"] - q.get(tiles.base(chosen), order[0]["q"])
             options = [actual] + ([raw[0]["q"] - value for value in every(claim.tile)] if claim.tile in q else [])
             verdicts.append(Verdict(claim, any(_close(claim.value, value) for value in options), f"差距 {actual:.2f}", actual))
         elif claim.kind in ("severity", "category"):
@@ -259,7 +281,7 @@ def mask_quotes(text: str) -> str:
 
 def check(text: str, position: dict, chosen: str | None = None, rules=()) -> tuple[list[Verdict], list[Verdict]]:
     """回傳（全部判定, 錯誤判定）。「」內是引用學習者的話，不算解說本身的主張。"""
-    verdicts = verify(extract(mask_quotes(text), rules), position, chosen)
+    verdicts = verify(extract(mask_quotes(prose.clean(text)), rules), position, chosen)
     return verdicts, [v for v in verdicts if not v.ok]
 
 
@@ -274,9 +296,9 @@ def coverage(text: str, rules=()) -> dict:
     驗證器只能檢查它認得的句型；模型換個說法，錯誤就可能溜過去。這個比例低，
     代表有事實陳述沒被檢查到，要拿那些句子去擴充句型（未被涵蓋的句子會列出來）。
     """
-    body = QUOTED.sub("「…」", text)
+    body = QUOTED.sub("「…」", prose.clean(text))
     sentences = [s.strip() for s in re.split(r"[。\n]", body) if s.strip()]
-    factual = [s for s in sentences if TILE_TOKEN.search(s) and FACT_WORDS.search(s)]
+    factual = [s for s in sentences if TILE_TOKEN.search(s) and FACT_WORDS.search(s) and not s.endswith(("？", "?"))]      # 問句沒有陳述事實
     unchecked = [s for s in factual if not extract(s, rules)]
     return {"factual_sentences": len(factual), "unchecked": unchecked,
             "rate": round(1 - len(unchecked) / len(factual), 4) if factual else 1.0}

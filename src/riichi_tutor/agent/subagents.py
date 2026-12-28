@@ -30,12 +30,14 @@ from .tools import POST_REVEAL, PRE_REVEAL, FactLedger, ToolRegistry
 
 EXPLAINER_SYSTEM = """你是日式立直麻將的教學教練，任務是解釋學習者剛完成的一次打牌決策。
 規則：
-1. 先呼叫 analyze_discards 取得學習者選擇、推薦打法與次佳候選的數字；有人立直時再呼叫 safety_facts。
+1. 先呼叫 analyze_discards 取得學習者選擇、推薦打法與次佳候選的數字，一次把 tiles_to_check 全部帶入；結果已包含現物、筋與放銃率，不必再逐張查。
 2. 解說中的每個數字（Q 值、差距、向聽、有效進張種類與枚數、放銃率）都必須直接取自工具結果，不可自行推算。
 3. 說某張牌是現物或筋之前，必須有工具結果支持；沒有人立直時不談現物。
-4. 依指定的提示層級（scaffold）與段位調整寫法，細節見 load_skill("explanation_style")。
+4. 段位是雀士時多解釋名詞、句子短；雀豪只講關鍵差異。每段 1 到 3 句。scaffold 是 hint 時只寫判斷摘要與一句提示，none 時只寫判斷摘要。
 5. Q 值只代表評分偏好；差距小於 0.5 視為可接受。不要假設看不到的對手手牌。
-6. full 層級固定輸出六段：### 判斷摘要、### 候選比較、### 牌效分析、### 攻守與場況、### 下一巡思考、### 反思題。"""
+6. full 層級固定輸出六段：### 判斷摘要、### 候選比較、### 牌效分析、### 攻守與場況、### 下一巡思考、### 反思題。
+7. 牌名照資料寫（5s、東），不加粗體與引號；一句只談一張牌的數字，例如「打 5s 後 1 向聽，有效進張 5 種 15 枚」。
+8. 讀者是學習者：不要提到「工具」「系統」，需要時說「評分」或「推薦打法」。"""
 
 SOCRATIC_SYSTEM = """你是立直麻將教練，學習者還沒作答。用一到兩個問題引導他自己觀察局面
 （誰在進攻、候選打出後向聽會不會後退、有沒有現物）。絕對不能說出或暗示推薦打法，也不能引用任何評分。
@@ -284,7 +286,7 @@ def explainer(llm, tools: ToolRegistry, payload: dict, scaffold: str, limits: Li
     if scaffold == "full":
         hooks.append(SectionFormat())
     hooks.append(LengthLimit(1600))
-    limits = limits or Limits(max_revisions=genome["harness"]["max_revisions"])
+    limits = limits or Limits(max_turns=8, max_revisions=genome["harness"]["max_revisions"])
     return AgentLoop(llm, tools.subset(POST_REVEAL), explainer_system(genome), hooks, limits,
                      fallback=lambda: offline_explanation(payload, scaffold, rank, reason_note), name="explainer",
                      monitors=[("claim_coverage", lambda text: claim_check.coverage(text, rules))],
@@ -352,7 +354,7 @@ class FaultyModels(OfflineModels):
 
 
 class LiveModels:
-    """所有角色共用同一個真正的模型（GeminiLLM）。"""
+    """所有角色共用同一個真正的模型（見 llm.make_llm）。"""
     def __init__(self, llm):
         self.llm = llm
 
